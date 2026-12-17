@@ -35,11 +35,7 @@ footer .legal{display:flex;gap:18px}footer .legal a{color:#A9A5AE;text-decoratio
 .check{flex:0 0 44px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(100deg,#FFE08A,#F3CA5B 50%,#E3A93A);color:#1A1200;font-weight:800;font-size:20px}
 .confirm b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:20px;color:#F6F3EF}
 .confirm span{color:#A9A5AE;font-size:15px}
-.letter{position:relative;isolation:isolate;padding:58px 30px 50px;color:#2B2118;filter:drop-shadow(0 26px 34px rgba(0,0,0,.55))}
-.letter::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:6px;
- background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='600'%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='3' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .4 0 0 0 0 .2 0 0 0 1.1 -.45'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23b)'/%3E%3C/svg%3E"),linear-gradient(160deg,#F3E2BC 0%,#EBD5A6 45%,#E4CA94 100%);background-size:600px 600px,100% 100%;
- box-shadow:inset 0 0 34px rgba(150,105,45,.45),inset 0 0 6px rgba(120,80,30,.5);filter:url(#deckle)}
-.letter::after{content:"";position:absolute;inset:0;z-index:-1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.55' numOctaves='4' seed='7'/%3E%3CfeDiffuseLighting lighting-color='%23fff' surfaceScale='2.2'%3E%3CfeDistantLight azimuth='45' elevation='55'/%3E%3C/feDiffuseLighting%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");background-size:300px 300px;mix-blend-mode:multiply;opacity:.38;filter:url(#deckle);border-radius:6px}
+.letter{position:relative;padding:30px 14px 24px;color:#2B2118;border-style:solid;border-width:40px;border-image:url(/img/paper.webp) 40 fill round}
 .head-l{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;padding-bottom:16px;margin-bottom:30px;border-bottom:1px solid rgba(90,60,25,.28)}
 .head-l b{font-family:Lora,Georgia,serif;font-weight:600;font-size:17px;color:#2B2118;letter-spacing:.02em}
 .head-l span{font-family:Lora,Georgia,serif;font-style:italic;font-size:14px;color:#6E5636}
@@ -50,11 +46,10 @@ footer .legal{display:flex;gap:18px}footer .legal a{color:#A9A5AE;text-decoratio
 .letter blockquote{margin:30px 0;padding:0 0 0 18px;border-left:2px solid #A8742A;font-family:Lora,Georgia,serif;font-style:italic;font-size:20px;line-height:1.5;color:#22180F}
 .sign{margin-top:30px}.sign p{font-style:italic}.sign img{width:240px;max-width:70%;height:auto;display:block;margin-top:4px}
 .home{display:inline-block;margin-top:32px;color:#FFE08A;text-decoration:none;font-weight:600}
-@media (min-width:720px){.letter{padding:72px 80px 64px}}
+@media (min-width:720px){.letter{padding:40px 40px 30px}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="deckle" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035 0.05" numOctaves="4" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="16" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 <nav><div class="wrap"><a class="logo" href="/">Riccardo Corsano<span>.</span></a><a class="back" href="/">← Torna al sito</a></div></nav>
 <main class="wrap">
 <div class="confirm"><div class="check" aria-hidden="true">✓</div><div><b>Richiesta inviata.</b><span>Ti contatterò io, direttamente.</span></div></div>
