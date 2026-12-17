@@ -20,6 +20,10 @@
 .check a{color:var(--y1)}
 .err{border-color:#E5484D!important}
 footer .legal{display:flex;gap:18px}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--y2)}
+
+.testi{position:relative;padding:84px 28px 28px!important;overflow:hidden}
+.testi .qm{position:absolute;top:2px;left:22px;margin:0!important;font-family:"Bricolage Grotesque",Georgia,serif;font-weight:800;font-size:150px;line-height:1;color:var(--y2)!important;opacity:.95}
+.testi p{font-size:26px!important;line-height:1.25!important}
 </style>
 <style>
 :root{
@@ -269,13 +273,13 @@ nav.open .mmenu{display:flex}
       <a href="#perchi">Con chi lavoro</a>
       <a href="#ruolo">Fractional?</a>
       <a href="#lavoro">Come lavoro</a>
-      <a href="#caso">Un caso</a>
+      <a href="#caso">Un caso reale</a>
       <a href="#chi">Chi sono</a>
     </div>
-    <div class="navr"><a class="btn btn-main" href="#contatti">Parliamone</a><button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.querySelector('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span></button></div>
+    <div class="navr"><button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.querySelector('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span></button></div>
   </div>
   <div class="mmenu" onclick="if(event.target.tagName==='A'){document.querySelector('nav').classList.remove('open')}">
-    <a href="#perchi">Con chi lavoro</a><a href="#ruolo">Fractional?</a><a href="#lavoro">Come lavoro</a><a href="#caso">Un caso</a><a href="#chi">Chi sono</a>
+    <a href="#perchi">Con chi lavoro</a><a href="#ruolo">Fractional?</a><a href="#lavoro">Come lavoro</a><a href="#caso">Un caso reale</a><a href="#chi">Chi sono</a>
   </div>
 </nav>
 
@@ -283,12 +287,10 @@ nav.open .mmenu{display:flex}
   <div class="wrap hero-grid">
     <div class="hero-text">
     <h1 class="title" aria-label="Aiuto Aziende ambiziose a raggiungere Risultati eccezionali."><span class="w" style="--i:0">Aiuto</span> <span class="w hl" style="--i:1">Aziende</span> <span class="w hl" style="--i:2">ambiziose</span> <span class="w" style="--i:3">a</span> <span class="w" style="--i:4">raggiungere</span> <span class="w hl" style="--i:5">Risultati</span> <span class="w hl" style="--i:6">eccezionali</span><span class="w" style="--i:7">.</span></h1>
-    <p class="sub fade" style="--d:.95s">Oggi fare è sempre più facile. Dare direzione, no.<br><br>Entro in azienda come Fractional Manager: costruisco il team, i processi e i numeri per crescere. E li guido io, al posto tuo.</p>
+    <p class="sub fade" style="--d:.95s">Oggi “fare” è sempre più facile.<br>Dare direzione, no.<br><br>Entro in azienda come Fractional Manager: costruisco il team, i processi e i numeri per crescere. E li guido io.</p>
     <div class="ctas fade" style="--d:1.1s">
-      <a class="btn btn-main" href="#contatti">Prenota una call conoscitiva <span class="arrow">→</span></a>
-      <a class="btn btn-ghost" href="#lavoro">Come lavoro</a>
+      <a class="btn btn-main" href="#lavoro">Come lavoro <span class="arrow">→</span></a>
     </div>
-    <p class="note fade" style="--d:1.2s">Rispondo entro 48 ore lavorative.</p>
     </div>
     <div class="hero-photo fade" style="--d:.6s"><img src="/img/riccardo-1.jpg" alt="Riccardo Corsano"></div>
   </div>
@@ -305,7 +307,7 @@ nav.open .mmenu{display:flex}
   <div class="wrap">
     <div class="head rv">
       <span class="eyebrow">Con chi lavoro</span>
-      <h2>Non conta il settore. <span class="hl">Né quanto sei grande.</span></h2>
+      <h2>Non conta il settore.<br><span class="hl">Né quanto sei grande.</span></h2>
       <p>Lavoro con Aziende che vogliono crescere sul serio. E che sono pronte a investire in modo importante in un manager che le porti ai risultati che vogliono.</p>
     </div>
     <div class="forwho">
@@ -364,12 +366,12 @@ nav.open .mmenu{display:flex}
   <div class="wrap">
     <div class="head rv">
       <span class="eyebrow">Come si parte</span>
-      <h2>Quattro passi. Nessun preventivo al buio.</h2>
+      <h2>Dal primo confronto al piano, in quattro passi.</h2>
     </div>
     <div class="steps">
-      <div class="step rv"><b>1</b><h3>Call conoscitiva</h3><p>Capiamo se ha senso. Se non ce l'ha, te lo dico.</p></div>
-      <div class="step rv"><b>2</b><h3>Questionario</h3><p>Numeri e contesto prima di vederci. Così in sala non si perde tempo.</p></div>
-      <div class="step rv"><b>3</b><h3>Workshop</h3><p>Usciamo con il piano 30-60-90. Non con un "ti mando una proposta".</p></div>
+      <div class="step rv"><b>1</b><h3>Call conoscitiva</h3><p>Capiamo se ha senso per te un Fractional Manager. Se non ce l'ha, te lo dico.</p></div>
+      <div class="step rv"><b>2</b><h3>Questionario</h3><p>Prima di vederci, avrò bisogno di numeri e contesto. Così in meeting ci concentriamo su cosa conta.</p></div>
+      <div class="step rv"><b>3</b><h3>Workshop</h3><p>Traccio la direzione e, in base al problema, ne esci con un piano 30-60-90 giorni per risolverlo.</p></div>
       <div class="step rv"><b>4</b><h3>Si parte</h3><p>Team, processi, dashboard. E la prima riunione settimanale.</p></div>
     </div>
   </div>
@@ -378,8 +380,8 @@ nav.open .mmenu{display:flex}
 <section id="caso" style="padding-top:0">
   <div class="wrap">
     <div class="head rv">
-      <span class="eyebrow">Un caso</span>
-      <h2>Tre settembre di fila. <span class="hl">Sempre in crescita.</span></h2>
+      <span class="eyebrow">Un caso reale</span>
+      <h2>Tre anni di fila. <span class="hl">Sempre in crescita.</span></h2>
     </div>
     <div class="case rv">
       <div class="years"><span>2024 ↑</span><span>2025 ↑</span><span>2026 ↑</span></div>
@@ -397,10 +399,10 @@ nav.open .mmenu{display:flex}
     <div class="rv">
       <span class="eyebrow">Chi sono</span>
       <h2 style="margin-top:14px">Un manager con <span class="hl">10 anni di esperienza</span> nel marketing.</h2>
-      <p class="lead" style="font-size:20px;color:var(--text);font-weight:500">Forgiato sul campo di battaglia, con un'attenzione da boutique e un approccio da startup. Fortemente orientato al risultato, senza trascurare l'etica.</p>
+      <p class="lead" style="font-size:20px;color:var(--text);font-weight:500">Forgiato sul campo di battaglia del mondo startup, con un'attenzione al dettaglio da boutique. Fortemente orientato al risultato, ma senza mai trascurare l'etica.</p>
       <p class="lead">Ho aiutato FitLeads a crescere da zero, fino a diventare una boutique agency che fa lead generation solo per il fitness. Da consulente indipendente ho seguito progetti per aziende multinazionali, organizzazioni multilaterali e startup corporate.</p>
       <p class="lead">Oggi porto lo stesso metodo dentro le Aziende degli altri. Da Fractional Manager.</p>
-      <div class="testi"><p>"Quando entri tu in azienda, c'è un prima e un dopo."</p><span><em>La frase tipica di un imprenditore con cui lavoro</em></span></div>
+      <div class="testi"><span class="qm" aria-hidden="true">“</span><p>Quando entri tu in azienda, c'è un prima e un dopo.</p><span><em>La frase tipica di un imprenditore con cui lavoro</em></span></div>
     </div>
   </div>
 </section>
@@ -422,7 +424,7 @@ nav.open .mmenu{display:flex}
         <label>Dove vuoi portare l'azienda<textarea name="messaggio" rows="4"></textarea></label>
         <label class="check"><input name="privacy" type="checkbox" required><span>Ho letto l'<a href="/privacy">informativa privacy</a> e acconsento al trattamento dei miei dati per essere ricontattato.</span></label>
         <button class="btn btn-main" type="submit">Invia la richiesta <span class="arrow">→</span></button>
-        <p class="note" id="lead-msg" role="status">Rispondo entro 48 ore lavorative.</p>
+        <p class="note" id="lead-msg" role="status"></p>
       </form>
     </div>
   </div>
@@ -451,7 +453,7 @@ nav.open .mmenu{display:flex}
     if(!ok){msg.textContent='Compila tutti i campi e accetta l\'informativa privacy.';return;}
     var btn=f.querySelector('button');btn.disabled=true;msg.textContent='Invio in corso...';
     var fd=new FormData(f);var data=new URLSearchParams();['nome','email','telefono','messaggio'].forEach(function(k){data.append(k,(fd.get(k)||'').trim());});var az=(fd.get('azienda')||'').trim(),ms=(fd.get('messaggio')||'').trim();data.append('azienda',ms?az+' | '+ms:az);data.append('fonte','riccardocorsano.it');
-    var done=function(){f.reset();btn.disabled=false;msg.textContent='Ricevuto. Ti rispondo entro 48 ore lavorative.';};
+    var done=function(){f.reset();btn.disabled=false;msg.textContent='Ricevuto. Ti ricontatto a breve.';};
     if(!SHEET_ENDPOINT){setTimeout(done,600);return;}
     fetch(SHEET_ENDPOINT,{method:'POST',mode:'no-cors',body:data}).then(done).catch(function(){btn.disabled=false;msg.textContent='Qualcosa è andato storto. Riprova tra poco.';});
   });
