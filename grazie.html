@@ -56,7 +56,7 @@ footer .legal{display:flex;gap:18px}footer .legal a{color:#A9A5AE;text-decoratio
 
 <article class="letter">
 <div class="head-l"><b>Riccardo Corsano</b><span>Monza, <span id="oggi">oggi</span></span></div>
-<p class="salut">Imprenditore,</p>
+<p class="salut">Ciao<span id="nome"></span>,</p>
 <p>vorrei che anche altri come te potessero vivere quello che il marketing ha fatto per me.</p>
 <p><strong>Il marketing ha cambiato e migliorato la mia vita professionale.</strong></p>
 <p>Da studente mi ha permesso di avviarmi nel mondo del lavoro.<br>Dal nulla, nei primi mesi di Covid, mi ha dato accesso a una delle aziende più vibranti di Milano.</p>
@@ -81,6 +81,7 @@ footer .legal{display:flex;gap:18px}footer .legal a{color:#A9A5AE;text-decoratio
 <a class="home" href="/">← Torna al sito</a>
 </main>
 <footer><div class="wrap"><span>© 2026 Riccardo Corsano · P.IVA 03832240125</span><span class="legal"><a href="/privacy">Privacy Policy</a><a href="/cookie">Cookie Policy</a></span></div></footer>
-<script>try{document.getElementById('oggi').textContent=new Date().toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});}catch(e){}</script>
+<script>try{var n=sessionStorage.getItem('rc_nome');if(n){n=n.charAt(0).toUpperCase()+n.slice(1).toLowerCase();document.getElementById('nome').textContent=' '+n;}}catch(e){}
+try{document.getElementById('oggi').textContent=new Date().toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});}catch(e){}</script>
 </body>
 </html>
