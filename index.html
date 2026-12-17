@@ -1,978 +1,477 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230B0B0D%22/%3E%3Ctext x=%2232%22 y=%2243%22 font-family=%22Arial%22 font-weight=%22900%22 font-size=%2230%22 text-anchor=%22middle%22 fill=%22%23F3CA5B%22%3ERC%3C/text%3E%3C/svg%3E">
+<title>Riccardo Corsano · Fractional manager</title>
+<meta name="description" content="Fractional manager. Aiuto aziende ambiziose a raggiungere risultati eccezionali: acquisizione, numeri prevedibili, sistemi e team.">
+<meta name="theme-color" content="#0B0B0D">
+<style>@font-face{font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/inter-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/inter-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/inter-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/inter-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/bricolage-grotesque-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:800;font-display:swap;src:url(/fonts/bricolage-grotesque-latin-800-normal.woff2) format("woff2")}
 
-  <!-- Cookiebot (consenso cookie) - deve restare il PRIMO script del head -->
-  <script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="96f6b64e-50a9-44e4-8144-28cab5bf46bd" data-blockingmode="auto" type="text/javascript"></script>
-
-  <title>Riccardo Corsano — Consulente Marketing Brianza</title>
-  <meta name="description" content="Lavoro con imprenditori della Brianza per trasformare il marketing da costo a leva di crescita. Pochi clienti, seguiti bene. Risultati misurabili." />
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Riccardo Corsano — Consulente Marketing Brianza" />
-  <meta property="og:description" content="Trasformo il marketing da voce di costo a leva di crescita reale. Pochi clienti selezionati, seguiti direttamente. Risultati misurabili." />
-
-  <!-- Fonts: Chivo (display) + Inter (body) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,400;0,700;0,800;0,900;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
-  <!-- TODO: inserire qui Meta Pixel / GA4 se necessario -->
-
-  <style>
-/* =========================================================
-   Riccardo Corsano — Landing Consulente Marketing
-   Palette: bianco / nero #222222 / oro #F3CA5B
-   Font: Chivo (display) + Inter (body)
-   Rework CRO + visual: hero drammatico, social proof,
-   numeri animati, sticky CTA, gerarchia forte.
-   ========================================================= */
-
-:root {
-  --black: #1a1a1a;
-  --black-2: #222222;
-  --panel: #262626;
-  --white: #ffffff;
-  --gold: #f3ca5b;
-  --gold-2: #ffd873;
-  --gold-dark: #c99a2e;
-
-  --ink: #1a1a1a;
-  --ink-soft: #57564f;
-  --paper: #ffffff;
-  --paper-soft: #f7f4ec;
-  --line: #e6e2d8;
-
-  --on-dark: #f4f1ea;
-  --on-dark-soft: #a8a59d;
-  --line-dark: #383838;
-
-  --error: #d8503f;
-  --red: #e23b2b;
-  --green: #3f9d6a;
-
-  --maxw: 1120px;
-  --maxw-narrow: 760px;
-  --radius: 10px;
-  --radius-lg: 16px;
-
-  --font-display: "Chivo", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, sans-serif;
-
-  --ease: cubic-bezier(0.22, 1, 0.36, 1);
-  --shadow-soft: 0 18px 50px rgba(26, 26, 26, 0.10);
-  --shadow-gold: 0 14px 40px rgba(243, 202, 91, 0.30);
-
-  /* grana / noise premium per sezioni scure */
-  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+.mailbtn{display:inline-flex;margin-top:4px;font-weight:600;color:var(--y1);text-decoration:none}
+.check{flex-direction:row;align-items:flex-start;gap:10px;font-size:13px;color:var(--muted);line-height:1.5}
+.check input{width:20px;height:20px;margin:1px 0 0;padding:0;flex:0 0 20px;accent-color:var(--y2)}
+.check a{color:var(--y1)}
+.err{border-color:#E5484D!important}
+footer .legal{display:flex;gap:18px}footer .legal a{color:var(--muted)}footer .legal a:hover{color:var(--y2)}
+</style>
+<style>
+:root{
+  --bg:#0B0B0D; --surface:#141417; --surface2:#1C1C21; --line:#25252B;
+  --text:#F6F3EF; --muted:#A9A5AE; --dim:#7D7983;
+  --y1:#FFE08A; --y2:#F3CA5B; --y3:#E3A93A;
+  --grad:linear-gradient(100deg,var(--y1) 0%,var(--y2) 50%,var(--y3) 100%);
+  --light:#F4F2EE; --ink:#16151A;
+  --r:20px;
 }
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;letter-spacing:-.03em;margin:0;line-height:1.02}
+p{margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--y2)}
+.hl{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.btn-main{background:var(--grad);color:#1A1200;box-shadow:0 10px 30px -10px rgba(243,202,91,.55)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(243,202,91,.7)}
+.btn-ghost{border:1px solid #34343B;color:var(--text)}
+.btn-ghost:hover{border-color:var(--y2)}
+.arrow{transition:transform .2s ease}.btn:hover .arrow{transform:translateX(4px)}
+section{padding:88px 0}
+.head{display:flex;flex-direction:column;gap:14px;margin-bottom:36px;max-width:760px}
+.head h2{font-size:clamp(34px,7.5vw,58px)}
+.head p{color:var(--muted);font-size:17px}
 
-/* ---------- Reset ---------- */
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  font-family: var(--font-body);
-  font-size: 18px;
-  line-height: 1.7;
-  color: var(--ink);
-  background: var(--paper);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  overflow-x: hidden;
-}
-h1, h2, h3 { margin: 0; font-family: var(--font-display); line-height: 1.05; }
-p { margin: 0; }
-a { color: inherit; text-decoration: none; }
-ul { margin: 0; padding: 0; list-style: none; }
-img { max-width: 100%; display: block; }
-button { font-family: inherit; cursor: pointer; }
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(11,11,13,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:19px;text-decoration:none;letter-spacing:-.02em}
+.logo span{color:var(--y2)}
+.links{display:none;gap:28px;font-size:14px;color:var(--muted)}
+.links a{text-decoration:none}.links a:hover{color:var(--text)}
+nav .btn{min-height:40px;padding:0 18px;font-size:14px}
 
-/* ---------- Layout helpers ---------- */
-.wrap {
-  width: 100%;
-  max-width: var(--maxw);
-  margin-inline: auto;
-  padding-inline: 24px;
-}
-.wrap--narrow { max-width: var(--maxw-narrow); }
+/* hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 64px}
+.hero::before{content:"";position:absolute;inset:-20% -40% auto auto;width:620px;height:620px;background:radial-gradient(closest-side,rgba(243,202,91,.22),transparent 70%);pointer-events:none}
+.hero::after{content:"";position:absolute;inset:auto auto -30% -30%;width:520px;height:520px;background:radial-gradient(closest-side,rgba(227,169,58,.10),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;display:flex;flex-direction:column;gap:26px}
+.pill{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.03);font-size:13px;color:var(--muted)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--y2);box-shadow:0 0 0 4px rgba(243,202,91,.18)}
+.hero h1{font-size:clamp(44px,11.5vw,96px)}
+.hero .sub{font-size:18px;color:#CFCBD3;max-width:620px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ctas .btn{flex:1 1 auto}
+.note{font-size:13px;color:var(--dim)}
 
-.section { padding-block: 96px; position: relative; }
-.section--soft { background: var(--paper-soft); }
-.section--dark { background: var(--black); color: var(--on-dark); }
-.section--dark::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: var(--noise);
-  opacity: 0.04;
-  pointer-events: none;
-}
+/* numbers */
+.stats{display:grid;grid-template-columns:1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:18px}
+.stat{background:var(--surface);padding:22px 22px;display:flex;flex-direction:column;gap:4px}
+.stat b{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:40px;letter-spacing:-.03em;line-height:1}
+.stat span{color:var(--muted);font-size:14px}
 
-.accent { color: var(--gold-dark); }
-.section--dark .accent { color: var(--gold); }
-.text-red { color: var(--red); }
-.mark { box-shadow: inset 0 -0.42em 0 rgba(243, 202, 91, 0.42); }
+/* logos */
+.logos{padding:36px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.logos p{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);text-align:center;margin-bottom:18px}
+.marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.track{display:flex;gap:48px;width:max-content;animation:slide 28s linear infinite}
+.track span{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:22px;color:#8E8A94;white-space:nowrap}
 
-/* label kicker con barra oro */
-.kicker {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--font-body);
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  color: var(--gold-dark);
-  margin-bottom: 22px;
-}
-.section--dark .kicker { color: var(--gold); }
-.kicker::before {
-  content: "";
-  width: 28px;
-  height: 2px;
-  background: currentColor;
-}
+/* pains */
+.pains{display:grid;grid-template-columns:1fr;gap:12px}
+.pain{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:24px;display:flex;flex-direction:column;gap:8px;transition:border-color .2s,transform .2s}
+.pain:hover{border-color:rgba(243,202,91,.5);transform:translateY(-3px)}
+.pain h3{font-size:22px}
+.pain p{color:var(--muted);font-size:15px}
+.pain .n{font-size:12px;font-weight:700;color:var(--y2);letter-spacing:.1em}
 
-.h2 {
-  font-size: clamp(30px, 4.6vw, 46px);
-  font-weight: 900;
-  letter-spacing: -0.02em;
-  margin-bottom: 30px;
-  max-width: 24ch;
-}
-.h2--center { max-width: 20ch; margin-inline: auto; text-align: center; }
+/* light section */
+.light{background:var(--light);color:var(--ink)}
+.light .head p{color:#5B5862}
+.light .eyebrow{color:#B07A12}
+.vs{display:grid;grid-template-columns:1fr;gap:12px}
+.vs div{background:#fff;border:1px solid #E4E1DB;border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:10px}
+.vs small{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#7A7680}
+.vs h3{font-size:24px}
+.vs p{color:#4A4751;font-size:15px}
 
-.prose p { margin-bottom: 24px; color: var(--ink); }
-.prose p:last-child { margin-bottom: 0; }
+/* levers */
+.levers{border-top:1px solid var(--line)}
+.lever{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;padding:22px 0;border-bottom:1px solid var(--line)}
+.lever i{font-style:normal;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;color:var(--y2);font-size:15px;padding-top:6px}
+.lever h3{font-size:24px}
+.lever p{grid-column:2;color:var(--muted);font-size:15px}
 
-.connector { display: block; width: 2px; height: 60px; margin: 0 auto 44px;
-  background: linear-gradient(to bottom, transparent, var(--gold)); }
+/* offers */
+.offers{display:grid;grid-template-columns:1fr;gap:14px}
+.offer{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:12px}
+.offer.main{background:linear-gradient(160deg,#2A220C 0%,#1C1C21 62%);border-color:rgba(243,202,91,.45)}
+.tag{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:rgba(243,202,91,.12);color:var(--y1)}
+.offer h3{font-size:28px}
+.offer p{color:var(--muted);font-size:15px}
 
-/* ---------- Navbar (scura, persistente) ---------- */
-.nav {
-  position: sticky; top: 0; z-index: 60;
-  background: rgba(20, 20, 20, 0.72);
-  backdrop-filter: saturate(140%) blur(12px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  transition: background 0.3s var(--ease), box-shadow 0.3s var(--ease);
-}
-.nav.is-scrolled { background: rgba(20, 20, 20, 0.95); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
-.nav__inner {
-  max-width: var(--maxw); margin-inline: auto; height: 68px; padding-inline: 24px;
-  display: flex; align-items: center; justify-content: space-between;
-}
-.nav__brand { font-family: var(--font-display); font-weight: 900; font-size: 19px; letter-spacing: -0.01em; color: var(--white); }
-.nav__dot { color: var(--gold); }
-.nav__cta {
-  font-size: 14px; font-weight: 700; padding: 10px 20px; border-radius: 999px;
-  background: var(--gold); color: var(--black);
-  transition: transform 0.2s var(--ease), box-shadow 0.2s var(--ease);
-}
-.nav__cta:hover { transform: translateY(-1px); box-shadow: var(--shadow-gold); }
+/* steps */
+.steps{display:grid;grid-template-columns:1fr;gap:0;position:relative}
+.step{display:grid;grid-template-columns:48px 1fr;gap:4px 16px;padding-bottom:28px;position:relative}
+.step::before{content:"";position:absolute;left:23px;top:48px;bottom:0;width:2px;background:linear-gradient(var(--y2),transparent)}
+.step:last-child::before{display:none}
+.step b{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--grad);color:#1A1200;font-family:"Bricolage Grotesque",sans-serif;font-size:20px}
+.step h3{font-size:22px;padding-top:10px}
+.step p{grid-column:2;color:var(--muted);font-size:15px}
 
-/* ---------- Buttons ---------- */
-.btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-  font-weight: 700; font-size: 16px; padding: 16px 32px; border-radius: 999px;
-  border: 1.5px solid transparent; position: relative; overflow: hidden;
-  transition: transform 0.2s var(--ease), background 0.2s var(--ease),
-    border-color 0.2s var(--ease), color 0.2s var(--ease), box-shadow 0.2s var(--ease);
-}
-.btn--primary { background: var(--gold); color: var(--black); box-shadow: var(--shadow-gold); }
-.btn--primary:hover { background: var(--gold-2); transform: translateY(-2px); }
-/* shine */
-.btn--primary::after {
-  content: ""; position: absolute; top: 0; left: -120%; width: 60%; height: 100%;
-  background: linear-gradient(120deg, transparent, rgba(255,255,255,0.55), transparent);
-  transform: skewX(-20deg); transition: left 0.6s var(--ease);
-}
-.btn--primary:hover::after { left: 140%; }
-.btn--ghost { background: transparent; color: var(--on-dark); border-color: rgba(255,255,255,0.28); }
-.btn--ghost:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
-.btn--ghost-dark { background: transparent; color: var(--ink); border-color: var(--line); }
-.btn--ghost-dark:hover { border-color: var(--black); transform: translateY(-2px); }
-.btn--block { width: 100%; padding-block: 18px; font-size: 17px; }
+/* results */
+.results{display:grid;grid-template-columns:1fr;gap:12px}
+.result{border:1px dashed #3A3A42;border-radius:var(--r);padding:26px;display:flex;flex-direction:column;gap:6px}
+.result small{color:var(--dim);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.result b{font-family:"Bricolage Grotesque",sans-serif;font-size:44px;font-weight:800;letter-spacing:-.03em}
+.result p{color:var(--muted);font-size:15px}
 
-/* ---------- HERO ---------- */
-.hero {
-  background: var(--black); color: var(--on-dark);
-  padding-block: clamp(72px, 10vw, 120px);
-  overflow: hidden; position: relative;
-}
-.hero::before { /* glow oro */
-  content: ""; position: absolute; top: -10%; left: -5%;
-  width: 640px; height: 640px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(243,202,91,0.20), transparent 62%);
-  pointer-events: none;
-}
-.hero::after { /* grana */
-  content: ""; position: absolute; inset: 0; background-image: var(--noise);
-  opacity: 0.05; pointer-events: none;
-}
-.hero__grid {
-  position: relative; z-index: 1;
-  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center;
-}
-.hero__eyebrow {
-  font-family: var(--font-body); font-size: clamp(14px, 1.6vw, 16px); font-weight: 700;
-  letter-spacing: 0.03em; text-transform: uppercase; color: var(--on-dark);
-  line-height: 1.5; margin-bottom: 22px; max-width: 40ch;
-}
-.hero__eyebrow .hl { color: var(--gold); box-shadow: inset 0 -0.30em 0 rgba(243,202,91,0.22); }
-.hero__title {
-  font-size: clamp(42px, 6.4vw, 78px); font-weight: 900; letter-spacing: -0.03em;
-  line-height: 0.98; margin-bottom: 26px;
-}
-.hero__sub {
-  font-size: clamp(18px, 2vw, 21px); color: var(--on-dark-soft);
-  max-width: 52ch; margin-bottom: 36px;
-}
-.hero__sub .mark { color: var(--on-dark); }
-.hero__actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 26px; }
-.hero__trust {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-size: 15px; color: var(--on-dark-soft);
-}
-.hero__trust .tick { color: var(--gold); font-weight: 800; }
+/* about */
+.about{display:grid;grid-template-columns:1fr;gap:32px;align-items:start}
+.photo{aspect-ratio:4/5;overflow:hidden;border-radius:24px;border:1px solid var(--line);background:radial-gradient(120% 80% at 80% 0%,rgba(243,202,91,.22),transparent 60%),var(--surface);display:grid;place-items:center;color:var(--dim);font-size:14px}
+.about h2{font-size:clamp(32px,7vw,52px)}
+.about .lead{color:#CFCBD3;font-size:17px;margin:16px 0 8px}
+.facts{border-top:1px solid var(--line);margin-top:20px}
+.fact{display:flex;flex-direction:column;gap:2px;padding:18px 0;border-bottom:1px solid var(--line)}
+.fact b{font-family:"Bricolage Grotesque",sans-serif;font-size:30px;font-weight:800;letter-spacing:-.02em}
+.fact span{color:var(--muted);font-size:15px}
+.quote{margin-top:24px;padding:22px 24px;border-left:0;border-radius:var(--r);background:rgba(243,202,91,.08);font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:21px;line-height:1.3;letter-spacing:-.01em}
 
-/* foto hero incorniciata + accento oro offset */
-.hero__figure { position: relative; justify-self: center; width: 100%; max-width: 380px; }
-.portrait {
-  position: relative; z-index: 1; width: 100%; aspect-ratio: 4 / 5;
-  border-radius: var(--radius-lg); overflow: hidden;
-  border: 1px solid rgba(243, 202, 91, 0.35);
-  background: linear-gradient(160deg, #2f2f2f, #1c1c1c);
-  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.5);
+/* contact */
+.contact{background:radial-gradient(90% 60% at 100% 0%,rgba(243,202,91,.18),transparent 60%),var(--surface);border:1px solid var(--line);border-radius:28px;padding:30px 22px;display:grid;grid-template-columns:1fr;gap:32px}
+.contact h2{font-size:clamp(34px,7.5vw,56px)}
+.contact .lead{color:var(--muted);margin:14px 0 18px}
+.direct{display:flex;flex-direction:column;gap:10px;font-weight:600}
+.direct a{text-decoration:none;color:var(--y1)}
+form{display:flex;flex-direction:column;gap:14px}
+label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500;color:#CFCBD3}
+input,textarea{font:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1px solid #2F2F36;border-radius:14px;padding:14px 16px;outline:none;transition:border-color .2s}
+input:focus,textarea:focus{border-color:var(--y2)}
+form .btn{border:0;cursor:pointer;width:100%}
+
+footer{padding:36px 0 110px;color:var(--dim);font-size:13px}
+footer .wrap{display:flex;flex-direction:column;gap:10px}
+footer a{color:var(--y2);text-decoration:none}
+
+/* mobile sticky cta */
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;transform:translateY(140%);transition:transform .3s ease}.sticky.on{transform:none}
+.sticky .btn{width:100%}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.js .rv.in{opacity:1;transform:none}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+@media (min-width:720px){
+  .wrap{padding:0 32px}
+  section{padding:120px 0}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .pains,.vs,.results{grid-template-columns:repeat(2,1fr)}
+  .ctas .btn{flex:0 0 auto}
+  .contact{padding:56px}
 }
-.portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; z-index: 1; }
-.portrait__ph { /* fallback dietro alla foto, visibile solo se l'immagine manca */
-  position: absolute; inset: 0; z-index: 0; display: grid; place-items: center;
-  font-family: var(--font-display); font-weight: 900; font-size: 84px;
-  color: rgba(243,202,91,0.30); letter-spacing: -0.03em;
+@media (min-width:1024px){
+  .links{display:flex}
+  .hero{padding:120px 0 96px}
+  .pains{grid-template-columns:repeat(4,1fr)}
+  .vs,.offers,.results{grid-template-columns:repeat(3,1fr)}
+  .levers{display:grid;grid-template-columns:repeat(2,1fr);column-gap:56px;border-top:0}
+  .lever{border-top:1px solid var(--line);border-bottom:0}
+  .steps{grid-template-columns:repeat(4,1fr);gap:24px}
+  .step{grid-template-columns:1fr;padding-bottom:0}
+  .step::before{left:56px;right:0;top:23px;bottom:auto;width:auto;height:2px;background:linear-gradient(90deg,var(--y2),transparent)}
+  .step p{grid-column:1}
+  .about{grid-template-columns:5fr 7fr;gap:64px}
+  .contact{grid-template-columns:1fr 1fr;gap:56px}
+  .sticky{display:none}
+  footer{padding-bottom:40px}
+  footer .wrap{flex-direction:row;justify-content:space-between}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .track{animation:none;flex-wrap:wrap;justify-content:center;width:auto;gap:20px 36px}.track .dup{display:none}
+  .js .rv{opacity:1;transform:none;transition:none}
+  .btn,.pain{transition:none}
 }
 
-/* ---------- Social proof (loghi) ---------- */
-.proof { background: var(--paper-soft); border-bottom: 1px solid var(--line); padding-block: 48px; }
-.proof__label {
-  text-align: center; font-size: 13px; font-weight: 600; letter-spacing: 0.12em;
-  text-transform: uppercase; color: var(--ink-soft); margin-bottom: 28px;
-}
-.proof__row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; max-width: 1080px; margin-inline: auto; }
-.proof__logo {
-  display: grid; place-items: center; height: 96px; padding: 18px; overflow: hidden;
-  background: var(--white); border: 1px solid var(--line); border-radius: 12px; box-shadow: var(--shadow-soft);
-  font-family: var(--font-display); font-size: 15px; font-weight: 700; color: var(--ink-soft);
-  text-align: center; line-height: 1.2;
-}
-.proof__logo img {
-  max-height: 46px; max-width: 100%; width: auto; object-fit: contain;
-  transition: transform 0.25s var(--ease);
-}
-.proof__logo:hover img { transform: scale(1.06); }
-@media (max-width: 900px) { .proof__row { grid-template-columns: repeat(3, 1fr); max-width: 560px; } }
-@media (max-width: 560px) { .proof__row { grid-template-columns: repeat(2, 1fr); gap: 12px; } .proof__logo { height: 82px; padding: 14px; } }
+.forwho{display:grid;grid-template-columns:1fr;gap:12px;margin-top:8px}
+.forwho div{border-radius:var(--r);padding:24px;border:1px solid var(--line);background:var(--surface)}
+.forwho div.yes{background:linear-gradient(160deg,#2A220C 0%,#1C1C21 62%);border-color:rgba(243,202,91,.45)}
+.forwho p{font-size:18px;font-weight:500}
+.vs div.main{background:var(--ink);color:var(--text);border-color:var(--ink)}
+.vs div.main small{color:var(--y2)}.vs div.main p{color:#CFCBD3}
+.bigq{font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:clamp(28px,6.5vw,44px);line-height:1.1;letter-spacing:-.02em;margin-top:40px}
+.bigq small{display:block;font-family:Inter,sans-serif;font-weight:500;font-size:15px;color:var(--muted);letter-spacing:0;margin-top:14px}
+.case{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:28px 22px;display:flex;flex-direction:column;gap:18px}
+.case p{color:#CFCBD3;font-size:17px}
+.years{display:flex;gap:8px;flex-wrap:wrap}
+.years span{padding:8px 14px;border-radius:999px;background:rgba(243,202,91,.12);color:var(--y1);font-weight:700;font-size:14px}
+.testi{margin-top:24px;padding:24px;border-radius:var(--r);background:rgba(243,202,91,.08);border:1px solid rgba(243,202,91,.25)}
+.testi p{font-family:"Bricolage Grotesque",sans-serif;font-weight:600;font-size:22px;line-height:1.3;letter-spacing:-.01em}
+.testi span{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+@media (min-width:720px){.forwho{grid-template-columns:1fr 1fr}.case{padding:48px}}
 
-/* ---------- Stats ---------- */
-.stats__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
-.stat {
-  display: flex; flex-direction: column; align-items: center; gap: 14px; padding: 8px 32px;
-  position: relative; text-align: center;
-}
-.stat + .stat::before {
-  content: ""; position: absolute; left: 0; top: 6px; bottom: 6px; width: 1px;
-  background: var(--line-dark);
-}
-.stat__num {
-  font-family: var(--font-display); font-weight: 900; font-style: italic;
-  font-size: clamp(36px, 3.6vw, 54px); line-height: 1; color: var(--gold);
-  letter-spacing: -0.02em; display: flex; align-items: baseline; justify-content: center;
-}
-.stat__plus { font-size: 0.55em; margin-left: 2px; }
-.stat__label { font-size: 15px; line-height: 1.45; color: var(--on-dark-soft); max-width: 26ch; }
+.hero-grid{display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+.hero-text{display:flex;flex-direction:column;gap:26px}
+.hero-photo{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);box-shadow:0 40px 80px -40px rgba(243,202,91,.35)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,rgba(11,11,13,.55))}
+.logos{background:var(--light);border:0}
+.logos p{color:#6B6772}
+.marquee{-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{align-items:center;gap:56px}
+.track img{height:34px;width:auto;max-width:170px;object-fit:contain;filter:grayscale(1);opacity:.75;transition:filter .3s,opacity .3s}
+.track img:hover{opacity:1}.track img.wide{height:24px}.track img.nb{height:20px}.track img.sq{height:38px}
+.about{grid-template-columns:1fr!important;max-width:820px}
+@media (min-width:1024px){.hero-grid{grid-template-columns:7fr 5fr;gap:64px}}
 
-/* ---------- Benefits (numerati) ---------- */
-.benefits { margin-top: 8px; }
-.benefit {
-  display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: start;
-  padding: 30px 0; border-bottom: 1px solid var(--line);
-}
-.benefit:first-child { border-top: 1px solid var(--line); }
-.benefit__idx {
-  font-family: var(--font-display); font-weight: 900; font-size: 30px;
-  color: var(--gold); line-height: 1; min-width: 48px;
-}
-.benefit strong { display: block; font-weight: 700; font-size: 20px; color: var(--ink); margin-bottom: 6px; }
-.benefit span { display: block; color: var(--ink-soft); max-width: 62ch; }
+.title .w{display:inline-block;animation:wIn .9s cubic-bezier(.2,.7,.15,1) both;animation-delay:calc(.15s + var(--i)*.085s)}
+.title .hl{background-size:220% 100%;animation:wIn .9s cubic-bezier(.2,.7,.15,1) both,shine 4.5s ease-in-out 1.4s infinite;animation-delay:calc(.15s + var(--i)*.085s),calc(1.3s + var(--i)*.06s)}
+@keyframes wIn{from{opacity:0;transform:translateY(.45em) rotate(2deg);filter:blur(12px)}}
+@keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hl{background-image:linear-gradient(100deg,var(--y1) 0%,var(--y2) 30%,#FFF4CF 50%,var(--y2) 70%,var(--y3) 100%)}
+.fade{animation:fIn .9s ease both;animation-delay:var(--d)}
+@keyframes fIn{from{opacity:0;transform:translateY(16px)}}
+.navr{display:flex;align-items:center;gap:10px}
+.burger{width:44px;height:44px;border-radius:50%;border:1px solid #34343B;background:transparent;display:grid;place-content:center;gap:6px;cursor:pointer;padding:0}
+.burger span{display:block;width:18px;height:2px;background:var(--text);border-radius:2px;transition:transform .25s}
+nav.open .burger span:first-child{transform:translateY(4px) rotate(45deg)}nav.open .burger span:last-child{transform:translateY(-4px) rotate(-45deg)}
+.mmenu{display:none;flex-direction:column;padding:8px 20px 20px;border-top:1px solid rgba(255,255,255,.06)}
+.mmenu a{padding:14px 0;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:26px;text-decoration:none;border-bottom:1px solid var(--line)}
+nav.open .mmenu{display:flex}
+@media (min-width:1024px){.burger,.mmenu,nav.open .mmenu{display:none}}
+@media (prefers-reduced-motion:reduce){.title .w,.title .hl,.fade{animation:none}}
 
-/* ---------- Casi studio ---------- */
-.cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; margin-top: 12px; }
-.case {
-  background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg);
-  padding: 38px; display: flex; flex-direction: column; box-shadow: var(--shadow-soft);
-  position: relative; overflow: hidden; transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease);
-}
-.case::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: var(--gold); }
-.case:hover { transform: translateY(-4px); box-shadow: 0 26px 60px rgba(26,26,26,0.14); }
-.case__tag {
-  font-size: 12px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
-  color: var(--gold-dark); margin-bottom: 14px;
-}
-.case__name { font-size: 28px; font-weight: 900; letter-spacing: -0.02em; margin-bottom: 16px; }
-.case__body { color: var(--ink-soft); margin-bottom: 26px; }
-.case__result {
-  margin-top: auto; padding: 24px; background: var(--black); color: var(--on-dark);
-  border-radius: var(--radius); margin-bottom: 22px; position: relative; overflow: hidden;
-}
-.case__result::after {
-  content: ""; position: absolute; inset: 0; background-image: var(--noise); opacity: 0.05;
-}
-.case__num {
-  display: block; font-family: var(--font-display); font-weight: 900; font-style: italic;
-  font-size: clamp(34px, 4vw, 46px); line-height: 1; color: var(--gold);
-  letter-spacing: -0.02em; margin-bottom: 8px; position: relative;
-}
-.case__num-label { font-size: 14px; color: var(--on-dark-soft); line-height: 1.4; position: relative; }
-.case__objection { font-size: 15px; color: var(--ink-soft); font-style: italic; }
-
-/* ---------- Chi sono ---------- */
-.about { display: grid; grid-template-columns: 340px 1fr; gap: 52px; align-items: center; }
-.about__photo { margin: 0; position: relative; }
-.about__frame {
-  position: relative; z-index: 1; border-radius: var(--radius-lg); overflow: hidden;
-  aspect-ratio: 4 / 5; background: linear-gradient(160deg, #eee, #ddd);
-  border: 1px solid rgba(201, 154, 46, 0.35); box-shadow: var(--shadow-soft);
-}
-.about__frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; z-index: 1; }
-.about__frame .portrait__ph { color: rgba(201,154,46,0.35); }
-.about__text p:first-child { font-size: 21px; color: var(--ink); font-weight: 500; }
-
-/* ---------- Per chi è / non è ---------- */
-.fit { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
-.fit__col { padding: 40px; border-radius: var(--radius-lg); border: 1px solid var(--line); background: var(--white); }
-.fit__col--no { background: var(--black); color: var(--on-dark); border-color: var(--line-dark); position: relative; overflow: hidden; }
-.fit__col--no::after { content: ""; position: absolute; inset: 0; background-image: var(--noise); opacity: 0.05; }
-.fit__title { font-size: clamp(22px, 2.6vw, 28px); margin-bottom: 26px; max-width: none; position: relative; }
-.fit__col--no .fit__title { color: var(--on-dark); }
-.fit__list { position: relative; }
-.fit__list li { display: flex; gap: 14px; padding: 16px 0; font-size: 16px; line-height: 1.55; border-bottom: 1px solid var(--line); }
-.fit__col--no .fit__list li { border-color: var(--line-dark); color: var(--on-dark-soft); }
-.fit__list li:last-child { border-bottom: 0; padding-bottom: 0; }
-.fit__mark {
-  flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
-  font-weight: 800; font-size: 15px; margin-top: 1px;
-}
-.fit__mark--yes { background: rgba(63,157,106,0.14); color: var(--green); }
-.fit__mark--no { background: rgba(226,59,43,0.16); color: #ff7a6b; }
-
-/* ---------- Form / CTA ---------- */
-.cta { position: relative; overflow: hidden; }
-.cta::before {
-  content: ""; position: absolute; bottom: -20%; right: -8%;
-  width: 560px; height: 560px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(243,202,91,0.14), transparent 62%); pointer-events: none;
-}
-.cta__lead { text-align: center; color: var(--on-dark-soft); max-width: 54ch; margin: 0 auto 42px; font-size: 18px; position: relative; z-index: 1; }
-.form { max-width: 540px; margin-inline: auto; position: relative; z-index: 1; }
-.field { margin-bottom: 18px; }
-.field label { display: block; font-size: 14px; font-weight: 600; color: var(--on-dark-soft); margin-bottom: 8px; }
-.req { color: var(--gold); }
-.field input {
-  width: 100%; font-family: inherit; font-size: 16px; color: var(--on-dark);
-  background: #2b2b2b; border: 1px solid var(--line-dark); border-radius: var(--radius);
-  padding: 15px 16px; transition: border-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
-}
-.field input::placeholder { color: #6d6d6a; }
-.field input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(243,202,91,0.16); }
-.field.is-invalid input { border-color: var(--error); }
-.field__error { display: none; font-size: 13px; color: #ff8a7a; margin-top: 6px; }
-.field.is-invalid .field__error { display: block; }
-.form button { margin-top: 12px; }
-.form__micro { text-align: center; font-size: 13px; color: #85817a; margin-top: 16px; }
-.form__badges {
-  display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 24px; margin-top: 22px;
-  font-size: 13px; color: var(--on-dark-soft);
-}
-.form__badges span { display: inline-flex; align-items: center; gap: 8px; }
-.form__badges .tick { color: var(--gold); font-weight: 800; }
-.form__success {
-  text-align: center; max-width: 540px; margin: 20px auto 0; padding: 48px 24px;
-  border: 1px solid var(--gold); border-radius: var(--radius-lg);
-  background: rgba(243,202,91,0.07); position: relative; z-index: 1;
-}
-.form__success-title { font-family: var(--font-display); font-weight: 900; font-size: 30px; color: var(--gold); margin-bottom: 8px; }
-.form__success p:last-child { color: var(--on-dark-soft); }
-
-/* ---------- Footer ---------- */
-.footer { background: var(--black); color: var(--on-dark-soft); border-top: 1px solid var(--line-dark); padding-block: 40px; }
-.footer__inner { text-align: center; }
-.footer__name { font-family: var(--font-display); font-weight: 700; font-size: 17px; color: var(--on-dark); margin-bottom: 6px; }
-.footer__sep { color: var(--gold); }
-.footer__meta { font-size: 14px; }
-.footer__todo { opacity: 0.6; }
-
-/* ---------- Sticky CTA mobile ---------- */
-.sticky-cta {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
-  display: none; padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-  background: rgba(20,20,20,0.96); backdrop-filter: blur(8px);
-  border-top: 1px solid var(--line-dark);
-  transform: translateY(120%); transition: transform 0.3s var(--ease);
-}
-.sticky-cta.is-visible { transform: translateY(0); }
-.sticky-cta .btn { width: 100%; }
-
-/* ---------- Reveal ---------- */
-.reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s var(--ease), transform 0.6s var(--ease); }
-.reveal.is-visible { opacity: 1; transform: none; }
-
-@media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
-  .btn--primary::after { display: none; }
-  .pulse-dot { animation: none; }
-}
-
-/* ---------- Scarcity ---------- */
-.pulse-dot {
-  width: 9px; height: 9px; border-radius: 50%; background: var(--gold); flex: none;
-  box-shadow: 0 0 0 0 rgba(243, 202, 91, 0.5); animation: pulse 2.2s infinite;
-}
-@keyframes pulse {
-  0% { box-shadow: 0 0 0 0 rgba(243, 202, 91, 0.5); }
-  70% { box-shadow: 0 0 0 9px rgba(243, 202, 91, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(243, 202, 91, 0); }
-}
-.badge-scarcity {
-  display: inline-flex; align-items: center; gap: 10px;
-  font-size: 13px; font-weight: 600; letter-spacing: 0.02em;
-  padding: 8px 16px; border-radius: 999px; margin-bottom: 24px;
-  border: 1px solid rgba(243, 202, 91, 0.4); color: var(--gold);
-  background: rgba(243, 202, 91, 0.08);
-}
-.scarcity-box {
-  display: flex; align-items: center; justify-content: center; gap: 12px;
-  max-width: 560px; margin: 0 auto 34px; padding: 15px 22px; border-radius: 999px;
-  border: 1px solid rgba(243, 202, 91, 0.4); background: rgba(243, 202, 91, 0.08);
-  color: var(--on-dark); font-size: 16px; text-align: center; position: relative; z-index: 1;
-}
-.scarcity-box strong { color: var(--gold); font-weight: 700; }
-
-/* ---------- Manifesto: nemico / amico ---------- */
-.manifesto__grid {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin-top: 20px;
-  border: 1px solid var(--line-dark); border-radius: var(--radius-lg); overflow: hidden;
-  position: relative; z-index: 1;
-}
-.manifesto__col { padding: 44px; }
-.manifesto__col--enemy { border-right: 1px solid var(--line-dark); }
-.manifesto__label {
-  font-family: var(--font-display); font-weight: 900; letter-spacing: -0.02em;
-  font-size: clamp(24px, 3vw, 32px); color: var(--on-dark); margin-bottom: 24px;
-}
-.manifesto__list li {
-  display: flex; gap: 14px; padding: 14px 0; font-size: 16px; line-height: 1.5;
-  color: var(--on-dark-soft); border-bottom: 1px solid var(--line-dark);
-}
-.manifesto__list li:last-child { border-bottom: 0; padding-bottom: 0; }
-.manifesto__list li::before { flex: none; font-weight: 800; }
-.manifesto__col--enemy .manifesto__list li::before { content: "\2715"; color: var(--red); }
-.manifesto__col--friend .manifesto__list li::before { content: "\25C6"; color: var(--gold); font-size: 13px; margin-top: 3px; }
-
-/* ---------- Responsive ---------- */
-@media (max-width: 960px) {
-  .hero__grid { grid-template-columns: 1fr; gap: 44px; }
-  .hero__figure { order: -1; max-width: 300px; }
-  .stats__grid { grid-template-columns: 1fr 1fr; gap: 40px 0; }
-  .stat { padding: 8px 24px; }
-  .stat:nth-child(3)::before, .stat + .stat::before { top: 6px; bottom: 6px; }
-  .cases { grid-template-columns: 1fr; }
-  .fit { grid-template-columns: 1fr; }
-  .about { grid-template-columns: 1fr; gap: 32px; max-width: 540px; margin-inline: auto; text-align: center; }
-  .about__photo { max-width: 300px; margin-inline: auto; }
-}
-
-@media (max-width: 560px) {
-  body { font-size: 16px; }
-  .section { padding-block: 64px; }
-  .wrap { padding-inline: 20px; }
-  .stats__grid { grid-template-columns: 1fr; gap: 30px; }
-  .stat { padding: 8px 0; }
-  .stat + .stat::before { display: none; }
-  .hero__actions { flex-direction: column; }
-  .hero__actions .btn { width: 100%; }
-  .benefit { grid-template-columns: 1fr; gap: 6px; }
-  .benefit__idx { font-size: 24px; }
-  .case, .fit__col { padding: 28px; }
-  .sticky-cta { display: block; }
-  main { padding-bottom: 0; }
-  .footer { padding-bottom: 104px; }
-}
-
-@media (max-width: 640px) {
-  .manifesto__grid { grid-template-columns: 1fr; }
-  .manifesto__col--enemy { border-right: 0; border-bottom: 1px solid var(--line-dark); }
-  .manifesto__col { padding: 30px; }
-  .scarcity-box { font-size: 15px; }
-}
-  </style>
+.chi .about{grid-template-columns:1fr!important;max-width:1180px}
+.photo2{aspect-ratio:4/5;border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(22,21,26,.45);background:#E6E2DA;display:grid;place-items:center;color:#6B6772;font-size:14px;max-width:480px;width:100%}
+.chi h2{color:var(--ink)}
+.chi .hl{background-image:linear-gradient(100deg,#C8901A,#B07A12 50%,#8F6210)}
+.chi .lead{color:#4A4751!important}
+.chi .lead[style]{color:var(--ink)!important}
+.chi .testi{background:var(--ink);border-color:var(--ink)}
+.chi .testi p{color:var(--text)}.chi .testi span{color:#A9A5AE}
+@media (min-width:1024px){.chi .about{grid-template-columns:5fr 7fr!important;gap:64px}}
+</style>
 </head>
 <body>
-
-  <!-- ============ NAVBAR ============ -->
-  <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="#top" class="nav__brand">Riccardo Corsano<span class="nav__dot">.</span></a>
-      <a href="#contatto" class="nav__cta js-scroll">Contattami</a>
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Riccardo Corsano<span>.</span></a>
+    <div class="links">
+      <a href="#perchi">Con chi lavoro</a>
+      <a href="#ruolo">Fractional?</a>
+      <a href="#lavoro">Come lavoro</a>
+      <a href="#caso">Un caso</a>
+      <a href="#chi">Chi sono</a>
     </div>
-  </header>
-
-  <main id="top">
-
-    <!-- ============ 1. HERO ============ -->
-    <section class="section hero">
-      <div class="wrap">
-        <div class="hero__grid">
-          <div class="hero__content">
-            <h1 class="hero__title reveal">Hai costruito un'azienda seria.<br />Meriti un <span class="text-red">marketing</span> all'altezza.</h1>
-            <p class="hero__eyebrow reveal">Per imprenditori della <span class="hl">Brianza</span> con un'azienda che fattura almeno <span class="hl">500.000&euro;</span> l'anno</p>
-            <p class="hero__sub reveal">Lavoro con pochi imprenditori selezionati per trasformare il marketing da costo a leva di fatturato.<br />Non avrai un'agenzia, ma <span class="mark">un esperto con cui confrontarti</span>, per risultati misurabili.</p>
-            <span class="badge-scarcity reveal"><span class="pulse-dot" aria-hidden="true"></span> Posso seguire ancora max 2 progetti in Brianza</span>
-            <div class="hero__actions reveal">
-              <a href="#contatto" class="btn btn--primary js-scroll">Parliamone</a>
-              <a href="#casi" class="btn btn--ghost js-scroll">Vedi i risultati</a>
-            </div>
-            <p class="hero__trust reveal"><span class="tick">&#10003;</span> Risposta diretta, da me. Non da un commerciale.</p>
-          </div>
-
-          <!-- FOTO: salvare l'immagine come "riccardo.jpg" in questa cartella. -->
-          <figure class="hero__figure reveal">
-            <div class="portrait">
-              <span class="portrait__ph" aria-hidden="true">RC</span>
-              <img src="riccardo.jpg" alt="Riccardo Corsano, consulente marketing" loading="eager"
-                   onerror="this.style.display='none'" />
-            </div>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ SOCIAL PROOF ============ -->
-    <section class="proof">
-      <div class="wrap">
-        <p class="proof__label">Aziende con cui ho collaborato prima di passare alle realt&agrave; locali</p>
-        <div class="proof__row">
-          <span class="proof__logo" data-name="World Economic Forum"><img src="wef.png" alt="World Economic Forum" loading="lazy" onerror="var p=this.closest('.proof__logo');p.textContent=p.dataset.name;" /></span>
-          <span class="proof__logo" data-name="DAZN"><img src="dazn.png" alt="DAZN" loading="lazy" onerror="var p=this.closest('.proof__logo');p.textContent=p.dataset.name;" /></span>
-          <span class="proof__logo" data-name="La Gazzetta dello Sport"><img src="gazzetta.png" alt="La Gazzetta dello Sport" loading="lazy" onerror="var p=this.closest('.proof__logo');p.textContent=p.dataset.name;" /></span>
-          <span class="proof__logo" data-name="OneDay"><img src="oneday.png" alt="OneDay" loading="lazy" onerror="var p=this.closest('.proof__logo');p.textContent=p.dataset.name;" /></span>
-          <span class="proof__logo" data-name="NBA"><img src="nba.png" alt="NBA" loading="lazy" onerror="var p=this.closest('.proof__logo');p.textContent=p.dataset.name;" /></span>
-          <span class="proof__logo" data-name="Netflix"><img src="netflix.png" alt="Netflix" loading="lazy" onerror="var p=this.closest('.proof__logo');p.textContent=p.dataset.name;" /></span>
-          <!-- I file loghi stanno nella stessa cartella di index.html: wef.png, dazn.png, oneday.png, nba.png, netflix.png -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 6. CHI SONO ============ -->
-    <section class="section">
-      <div class="wrap">
-        <span class="connector reveal" aria-hidden="true"></span>
-        <h2 class="h2 h2--center reveal">Chi c'&egrave; dall'altra parte.</h2>
-        <div class="about">
-          <!-- FOTO: usa lo stesso "riccardo.jpg". Puoi mettere una seconda foto rinominandola qui. -->
-          <figure class="about__photo reveal">
-            <div class="about__frame">
-              <span class="portrait__ph" aria-hidden="true">RC</span>
-              <img src="riccardo.jpg" alt="Riccardo Corsano" loading="lazy" onerror="this.style.display='none'" />
-            </div>
-          </figure>
-          <div class="prose about__text">
-            <p class="reveal">Mi chiamo Riccardo Corsano.<br /><br /><span class="mark">Vivo a Monza</span>, lavoro da qui, e scelgo i clienti con cui collaborare nel territorio in cui opero.</p>
-            <p class="reveal">Ho iniziato a lavorare nel marketing digitale pi&ugrave; di 8 anni fa.<br /><br />Ho gestito campagne pubblicitarie per aziende nel fitness, nel retail, nel commercio locale.<br /><br />Ho lanciato business, costruito funnel, bruciato qualche budget sbagliato e imparato cosa funziona davvero quando il denaro in gioco &egrave; quello vero.</p>
-            <p class="reveal">Non ho un team di 20 persone.<br /><br />Non ho una sede con la reception e il caff&egrave; in capsula.<br /><br />Ho competenza diretta, esperienza accumulata sul campo e la scelta deliberata di lavorare con pochi clienti, seguiti bene.</p>
-            <p class="reveal">Se cerchi un'agenzia strutturata con un account dedicato che ti risponde entro 48 ore lavorative, ci sono decine di opzioni valide.<br /><br />Se cerchi qualcuno che entra nel merito del tuo business e si fa carico dei risultati, siamo noi a doverci parlare.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 3b. MANIFESTO: NEMICO / AMICO ============ -->
-    <section class="section section--dark manifesto">
-      <div class="wrap">
-        <h2 class="h2 h2--center reveal">Vediamo se stai dalla mia parte.</h2>
-        <div class="manifesto__grid">
-          <div class="manifesto__col manifesto__col--enemy reveal">
-            <p class="manifesto__label">Di cosa sono <span class="text-red">nemico</span></p>
-            <ul class="manifesto__list">
-              <li>Le agenzie mediocri.</li>
-              <li>I risultati mediocri.</li>
-              <li>I progetti che non portano profitto.</li>
-              <li>Il marketing fatto senza una logica.</li>
-              <li>Le attivit&agrave; online lasciate a met&agrave;, con i pezzi che mancano.</li>
-            </ul>
-          </div>
-          <div class="manifesto__col manifesto__col--friend reveal">
-            <p class="manifesto__label">Di cosa sono <span class="accent">amico</span></p>
-            <ul class="manifesto__list">
-              <li>Dei consulenti e freelance indipendenti sul pezzo, con cui mi confronto ogni giorno.</li>
-              <li>Dei risultati concreti e misurabili per chi seguo.</li>
-              <li>Dei progetti che fanno crescere l'azienda, non che le tirano la zappa sui piedi.</li>
-              <li>Del marketing mirato e su misura, non del copia-incolla con metodi fermi al 2010.</li>
-              <li>Di un ecosistema digitale completo, dove ogni pezzo &egrave; al suo posto e l'AI fa la differenza.</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 4. BENEFICI ============ -->
-    <section class="section section--soft">
-      <div class="wrap wrap--narrow">
-        <h2 class="h2 reveal">Come lavoro con chi scelgo di affiancare</h2>
-        <ul class="benefits">
-          <li class="benefit reveal">
-            <span class="benefit__idx" aria-hidden="true">01</span>
-            <div>
-              <strong>Il marketing smette di essere una spesa fissa senza senso.</strong>
-              <span>Costruiamo insieme un sistema che porta clienti in modo prevedibile, non campagne spot che durano un mese e poi si spengono.</span>
-            </div>
-          </li>
-          <li class="benefit reveal">
-            <span class="benefit__idx" aria-hidden="true">02</span>
-            <div>
-              <strong>Hai un interlocutore unico, sempre.</strong>
-              <span>Niente passaggi di mano, niente &ldquo;gliel'ho detto al team&rdquo;. Parli con me. Le decisioni le prendo io. La responsabilit&agrave; &egrave; mia.</span>
-            </div>
-          </li>
-          <li class="benefit reveal">
-            <span class="benefit__idx" aria-hidden="true">03</span>
-            <div>
-              <strong>Sai esattamente dove vanno i tuoi soldi.</strong>
-              <span>Ogni euro investito in advertising ha un obiettivo misurabile. Non lavoro con budget che &ldquo;si vedr&agrave;&rdquo;. Si sa prima dove si va.</span>
-            </div>
-          </li>
-          <li class="benefit reveal">
-            <span class="benefit__idx" aria-hidden="true">04</span>
-            <div>
-              <strong>Non perdi tempo a capire cosa sta succedendo.</strong>
-              <span>Ti racconto esattamente cosa stiamo facendo, perch&eacute;, e cosa ci aspettiamo. Senza gergo inutile.</span>
-            </div>
-          </li>
-          <li class="benefit reveal">
-            <span class="benefit__idx" aria-hidden="true">05</span>
-            <div>
-              <strong>Lavori con qualcuno che ha gi&agrave; visto cosa funziona e cosa brucia soldi.</strong>
-              <span>Ho gestito campagne in settori diversi per anni. So riconoscere gli errori prima di farli.</span>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- ============ 5. CASI STUDIO ============ -->
-    <section class="section" id="casi">
-      <div class="wrap">
-        <h2 class="h2 h2--center reveal">Risultati veri, per aziende del territorio che hanno spinto con me sul marketing.</h2>
-
-        <div class="cases">
-          <!-- Caso 1 -->
-          <article class="case reveal">
-            <span class="case__tag">Fotovoltaico</span>
-            <h3 class="case__name">MEV Electronics</h3>
-            <p class="case__body">Settore fotovoltaico.<br />Partendo da zero, abbiamo costruito la presenza digitale e le campagne di acquisizione clienti.</p>
-            <div class="case__result">
-              <span class="case__num">500.000&euro;+</span>
-              <span class="case__num-label">di vendite generate dal canale online in un anno</span>
-            </div>
-            <p class="case__objection">Aveva un team valido e competenze solide.<br />La volont&agrave; di investire in modo serio poi ha generato il resto.</p>
-          </article>
-
-          <!-- Caso 2 -->
-          <article class="case reveal">
-            <span class="case__tag">Gioielleria locale</span>
-            <h3 class="case__name">I Gioielli di Vale</h3>
-            <p class="case__body">Mercato locale, non metropolitano.<br />Strategia focalizzata su un singolo prodotto, il filo d'oro saldato, e sulla costruzione di una presenza locale autentica.</p>
-            <div class="case__result">
-              <span class="case__num">~10.000</span>
-              <span class="case__num-label">follower locali e centinaia di migliaia di &euro; di vendite da quel prodotto</span>
-            </div>
-            <p class="case__objection">Un'attivit&agrave; che molti avrebbero considerato &ldquo;troppo di nicchia&rdquo; per fare numeri seri online.</p>
-          </article>
-
-          <!-- TODO: per aggiungere un nuovo caso studio, duplicare un blocco <article class="case"> ... </article>. -->
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 2. NUMERI AUTOREVOLEZZA ============ -->
-    <section class="section section--dark stats">
-      <div class="wrap">
-        <div class="stats__grid">
-          <div class="stat reveal">
-            <span class="stat__num"><span class="stat__val" data-target="500000" data-suffix="&euro;">0</span><span class="stat__plus">+</span></span>
-            <span class="stat__label">di budget pubblicitario gestito direttamente</span>
-          </div>
-          <div class="stat reveal">
-            <span class="stat__num"><span class="stat__val" data-target="8" data-suffix="&nbsp;anni">0</span></span>
-            <span class="stat__label">di lavoro sul campo, non in aula</span>
-          </div>
-          <div class="stat reveal">
-            <span class="stat__num"><span class="stat__val" data-target="3000000" data-suffix="&euro;">0</span><span class="stat__plus">+</span></span>
-            <span class="stat__label">generati per clienti nel fitness, retail e commercio locale</span>
-          </div>
-          <div class="stat reveal">
-            <span class="stat__num"><span class="stat__val" data-target="300" data-suffix="&nbsp;milioni">0</span><span class="stat__plus">+</span></span>
-            <span class="stat__label">di impression sui canali social</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 3. PROBLEMA ============ -->
-    <section class="section section--soft">
-      <div class="wrap wrap--narrow">
-        <span class="connector reveal" aria-hidden="true"></span>
-        <h2 class="h2 reveal" style="max-width: none; text-align: center;">Il marketing per le aziende come la tua non deve essere un problema.<br />Deve essere qualcosa su cui spingere.</h2>
-        <div class="prose" style="text-align: center;">
-          <p class="reveal">Se in passato hai preso un'agenzia, o forse pi&ugrave; di una, ti hanno fatto un bel preventivo.<br />Forse ti hanno parlato di strategie e di obiettivi.<br />Poi per&ograve; qualcosa non ha funzionato: nessuno era davvero responsabile del tuo marketing.<br />Non &egrave; questione di settore, non &egrave; questione di report.<br />&Egrave; che non ci mettevano la faccia e la loro esperienza, io s&igrave;.</p>
-          <p class="reveal">Se hai provato con qualcuno che costava poco, beh...<br />Hai capito presto perch&eacute;.</p>
-          <p class="reveal">Se i soldi sono usciti e i risultati non sono arrivati: c'&egrave; un problema.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 7. PER CHI E' / NON E' ============ -->
-    <section class="section">
-      <div class="wrap">
-        <div class="fit">
-          <div class="fit__col fit__col--yes reveal">
-            <h2 class="h2 fit__title">Questo ha senso per te solo se:</h2>
-            <ul class="fit__list">
-              <li><span class="fit__mark fit__mark--yes" aria-hidden="true">&#10003;</span> <span>La tua azienda fattura almeno 500.000&euro; l'anno e vuoi che il marketing contribuisca davvero a quella cifra, non che la eroda.</span></li>
-              <li><span class="fit__mark fit__mark--yes" aria-hidden="true">&#10003;</span> <span>Hai gi&agrave; investito in marketing, non ha funzionato come speravi, e vuoi capire perch&eacute; prima di farlo ancora.</span></li>
-              <li><span class="fit__mark fit__mark--yes" aria-hidden="true">&#10003;</span> <span>Sei disposto a condividere numeri reali: fatturato, margini, obiettivi.<br />Non si lavora bene senza.</span></li>
-              <li><span class="fit__mark fit__mark--yes" aria-hidden="true">&#10003;</span> <span>Vuoi un rapporto diretto, non mediato.<br />Puoi chiamare. Puoi scrivere.<br />Puoi aspettarti una risposta da chi ha preso in mano il tuo progetto.</span></li>
-            </ul>
-          </div>
-          <div class="fit__col fit__col--no reveal">
-            <h2 class="h2 fit__title">Non ha senso contattarmi se:</h2>
-            <ul class="fit__list">
-              <li><span class="fit__mark fit__mark--no" aria-hidden="true">&times;</span> <span>Stai cercando qualcuno che &ldquo;ci provi&rdquo; con un budget minimo per vedere come va.<br />Non funziona cos&igrave;.</span></li>
-              <li><span class="fit__mark fit__mark--no" aria-hidden="true">&times;</span> <span>Vuoi delegare tutto e non saperne niente.<br />Il marketing che porta risultati richiede la tua partecipazione, almeno nella fase iniziale.</span></li>
-              <li><span class="fit__mark fit__mark--no" aria-hidden="true">&times;</span> <span>Hai bisogno di qualcuno che ti dica sempre di s&igrave;.<br />Non sono quello.</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ 8. FORM + CTA ============ -->
-    <section class="section section--dark cta" id="contatto">
-      <div class="wrap wrap--narrow">
-        <h2 class="h2 h2--center reveal">Parliamoci.</h2>
-        <div class="scarcity-box reveal"><span class="pulse-dot" aria-hidden="true"></span> <span>Al momento posso seguire ancora <strong>massimo 2 progetti in Brianza.</strong></span></div>
-        <p class="cta__lead reveal">Se quello che hai letto ha senso per la tua situazione, compila il form qui sotto.<br />Non &egrave; una richiesta di preventivo.<br />&Egrave; il primo passo per capire se c'&egrave; la base per lavorare insieme.<br />Ti contatter&ograve; io, direttamente.</p>
-
-        <!-- TODO: sostituire action con endpoint GoHighLevel o webhook -->
-        <form class="form reveal" id="contactForm" action="#" method="post" novalidate>
-          <div class="field">
-            <label for="nome">Nome e cognome <span class="req">*</span></label>
-            <input type="text" id="nome" name="nome" autocomplete="name" required />
-            <span class="field__error" data-for="nome"></span>
-          </div>
-          <div class="field">
-            <label for="azienda">Nome dell'azienda <span class="req">*</span></label>
-            <input type="text" id="azienda" name="azienda" autocomplete="organization" required />
-            <span class="field__error" data-for="azienda"></span>
-          </div>
-          <div class="field">
-            <label for="piva">Partita IVA <span class="req">*</span></label>
-            <input type="text" id="piva" name="piva" inputmode="numeric" required />
-            <span class="field__error" data-for="piva"></span>
-          </div>
-          <div class="field">
-            <label for="email">Email <span class="req">*</span></label>
-            <input type="email" id="email" name="email" autocomplete="email" required />
-            <span class="field__error" data-for="email"></span>
-          </div>
-          <div class="field">
-            <label for="telefono">Numero di telefono <span class="req">*</span></label>
-            <input type="tel" id="telefono" name="telefono" autocomplete="tel" required />
-            <span class="field__error" data-for="telefono"></span>
-          </div>
-
-          <button type="submit" class="btn btn--primary btn--block">Invia la richiesta</button>
-          <p class="form__micro">Non riceverai newsletter.<br />Non verrai ricontattato da commerciali.<br />Rispondo io.</p>
-        </form>
-
-        <div class="form__badges reveal">
-          <span><span class="tick">&#10003;</span> Rispondo io, direttamente</span>
-          <span><span class="tick">&#10003;</span> Dati riservati</span>
-          <span><span class="tick">&#10003;</span> Nessun impegno</span>
-        </div>
-
-        <div class="form__success" id="formSuccess" hidden>
-          <p class="form__success-title">Richiesta inviata.</p>
-          <p>Ti contatter&ograve; io, direttamente.</p>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ============ 9. FOOTER ============ -->
-  <footer class="footer">
-    <div class="wrap wrap--narrow footer__inner">
-      <p class="footer__name">Riccardo Corsano</p>
-      <p class="footer__meta">Consulente marketing indipendente in Brianza</p>
-      <!-- TODO: inserire link LinkedIn / social se disponibili -->
-    </div>
-  </footer>
-
-  <!-- ============ STICKY CTA (mobile) ============ -->
-  <div class="sticky-cta" id="stickyCta">
-    <a href="#contatto" class="btn btn--primary js-scroll">Parliamone &#8594;</a>
+    <div class="navr"><a class="btn btn-main" href="#contatti">Parliamone</a><button class="burger" type="button" aria-label="Apri il menu" aria-expanded="false" onclick="var n=document.querySelector('nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)"><span></span><span></span></button></div>
   </div>
+  <div class="mmenu" onclick="if(event.target.tagName==='A'){document.querySelector('nav').classList.remove('open')}">
+    <a href="#perchi">Con chi lavoro</a><a href="#ruolo">Fractional?</a><a href="#lavoro">Come lavoro</a><a href="#caso">Un caso</a><a href="#chi">Chi sono</a>
+  </div>
+</nav>
 
-  <script>
-/* =========================================================
-   Riccardo Corsano — Landing JS (vanilla, no deps)
-   ========================================================= */
-(function () {
-  "use strict";
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+    <h1 class="title" aria-label="Aiuto Aziende ambiziose a raggiungere Risultati eccezionali."><span class="w" style="--i:0">Aiuto</span> <span class="w hl" style="--i:1">Aziende</span> <span class="w hl" style="--i:2">ambiziose</span> <span class="w" style="--i:3">a</span> <span class="w" style="--i:4">raggiungere</span> <span class="w hl" style="--i:5">Risultati</span> <span class="w hl" style="--i:6">eccezionali</span><span class="w" style="--i:7">.</span></h1>
+    <p class="sub fade" style="--d:.95s">Oggi fare è sempre più facile. Dare direzione, no.<br><br>Entro in azienda come Fractional Manager: costruisco il team, i processi e i numeri per crescere. E li guido io, al posto tuo.</p>
+    <div class="ctas fade" style="--d:1.1s">
+      <a class="btn btn-main" href="#contatti">Prenota una call conoscitiva <span class="arrow">→</span></a>
+      <a class="btn btn-ghost" href="#lavoro">Come lavoro</a>
+    </div>
+    <p class="note fade" style="--d:1.2s">Rispondo entro 48 ore lavorative.</p>
+    </div>
+    <div class="hero-photo fade" style="--d:.6s"><img src="/img/riccardo-1.jpg" alt="Riccardo Corsano"></div>
+  </div>
+</header>
 
-  /* ---- Smooth scroll ---- */
-  document.querySelectorAll('a[href^="#"]').forEach(function (link) {
-    link.addEventListener("click", function (e) {
-      var id = link.getAttribute("href");
-      if (id === "#" || id.length < 2) return;
-      var target = document.querySelector(id);
-      if (!target) return;
-      e.preventDefault();
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-    });
-  });
+<div class="logos">
+  <p>Ho lavorato a progetti per</p>
+  <div class="marquee">
+    <div class="track"><img class="h40" src="/img/logo-1.png" alt="World Economic Forum"><img class="sq" src="/img/logo-2.svg" alt="Netflix"><img class="wide" src="/img/logo-3.svg" alt="UniCredit"><img class="h40" src="/img/logo-4.png" alt="La Gazzetta dello Sport"><img class="sq" src="/img/logo-5.svg" alt="DAZN"><img class="sq" src="/img/logo-6.svg" alt="NBA"><img class="h40" src="/img/logo-7.png" alt="OneDay"><img class="wide nb" src="/img/logo-8.svg" alt="NetBet"><img class="h40 dup" src="/img/logo-1.png" alt="" aria-hidden="true"><img class="sq dup" src="/img/logo-2.svg" alt="" aria-hidden="true"><img class="wide dup" src="/img/logo-3.svg" alt="" aria-hidden="true"><img class="h40 dup" src="/img/logo-4.png" alt="" aria-hidden="true"><img class="sq dup" src="/img/logo-5.svg" alt="" aria-hidden="true"><img class="sq dup" src="/img/logo-6.svg" alt="" aria-hidden="true"><img class="h40 dup" src="/img/logo-7.png" alt="" aria-hidden="true"><img class="wide nb dup" src="/img/logo-8.svg" alt="" aria-hidden="true"></div>
+  </div>
+</div>
 
-  /* ---- Navbar + sticky CTA allo scroll ---- */
-  var nav = document.getElementById("nav");
-  var sticky = document.getElementById("stickyCta");
-  var onScroll = function () {
-    var y = window.scrollY;
-    if (nav) nav.classList.toggle("is-scrolled", y > 8);
-    if (sticky) sticky.classList.toggle("is-visible", y > 620);
-  };
-  window.addEventListener("scroll", onScroll, { passive: true });
-  onScroll();
+<section id="perchi">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Con chi lavoro</span>
+      <h2>Non conta il settore. <span class="hl">Né quanto sei grande.</span></h2>
+      <p>Lavoro con Aziende che vogliono crescere sul serio. E che sono pronte a investire in modo importante in un manager che le porti ai risultati che vogliono.</p>
+    </div>
+    <div class="forwho">
+      <div class="rv"><p>Se cerchi qualcuno che esegua, non preoccuparti: conosco freelance bravissimi.</p></div>
+      <div class="yes rv"><p>Se cerchi qualcuno che decida la direzione e ne risponda, parliamone.</p></div>
+    </div>
+  </div>
+</section>
 
-  /* ---- Reveal on scroll ---- */
-  var revealEls = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { entry.target.classList.add("is-visible"); io.unobserve(entry.target); }
-      });
-    }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
-    revealEls.forEach(function (el) { io.observe(el); });
-  } else {
-    revealEls.forEach(function (el) { el.classList.add("is-visible"); });
-  }
+<section class="light" id="ruolo">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Fractional?</span>
+      <h2>Perché un Fractional, e non un'agenzia.</h2>
+      <p>Con l'AI la delivery costa sempre meno. Dare direzione e pensare, invece, è sempre più raro. Ed è lì che si gioca la crescita.</p>
+    </div>
+    <div class="vs">
+      <div class="rv"><small>Il freelance</small><h3>Fa. Ma si ferma lì.</h3><p>Spesso si limita alla delivery e fa fatica a lavorare su obiettivi.</p></div>
+      <div class="rv"><small>L'agenzia generalista</small><h3>Fa tutto. Poi alza le mani.</h3><p>Un po' di tutto, per tutti. Quando chiedi "il risultato", il discorso cambia.</p></div>
+      <div class="main rv"><small>Il Fractional Manager</small><h3>Risponde del risultato.</h3><p>Imposta obiettivi, crea piani, dirige l'esecuzione e monitora i progressi. Con la tensione al risultato di un interno, a costi più competitivi.</p></div>
+    </div>
+  </div>
+</section>
 
-  /* ---- Count-up numeri ---- */
-  var counters = document.querySelectorAll(".stat__val");
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function formatNum(n) { return Math.round(n).toLocaleString("it-IT"); }
-  function animateCount(el) {
-    var target = parseInt(el.getAttribute("data-target"), 10) || 0;
-    var suffix = el.getAttribute("data-suffix") || "";
-    if (reduce) { el.innerHTML = formatNum(target) + suffix; return; }
-    var dur = 1400, start = null;
-    function step(ts) {
-      if (!start) start = ts;
-      var p = Math.min((ts - start) / dur, 1);
-      var eased = 1 - Math.pow(1 - p, 3);
-      el.innerHTML = formatNum(target * eased) + suffix;
-      if (p < 1) requestAnimationFrame(step);
-    }
-    requestAnimationFrame(step);
-  }
-  if ("IntersectionObserver" in window) {
-    var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) { animateCount(entry.target); cio.unobserve(entry.target); }
-      });
-    }, { threshold: 0.6 });
-    counters.forEach(function (el) { cio.observe(el); });
-  } else {
-    counters.forEach(function (el) { el.innerHTML = formatNum(parseInt(el.getAttribute("data-target"), 10) || 0) + (el.getAttribute("data-suffix") || ""); });
-  }
+<section id="lavoro">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Come lavoro</span>
+      <h2>Una riunione a settimana. <span class="hl">Il resto lo vedi in dashboard.</span></h2>
+    </div>
+    <div class="levers">
+      <div class="lever rv"><i>01</i><h3>Creo il team</h3><p>Le persone giuste nei ruoli giusti, interne o esterne.</p></div>
+      <div class="lever rv"><i>02</i><h3>Creo i processi</h3><p>Chi fa cosa, entro quando, e come si misura.</p></div>
+      <div class="lever rv"><i>03</i><h3>Imposto delega e monitoring</h3><p>Ogni attività ha un responsabile e un KPI. Niente rincorse.</p></div>
+      <div class="lever rv"><i>04</i><h3>Gestisco il team al posto tuo</h3><p>Io guido le persone. Tu guardi i numeri.</p></div>
+      <div class="lever rv"><i>05</i><h3>Ci vediamo una volta a settimana</h3><p>Un'ora, io e te. Tutto il resto passa da dashboard condivise.</p></div>
+    </div>
+  </div>
+</section>
 
-  /* ---- Validazione form ---- */
-  var form = document.getElementById("contactForm");
-  var success = document.getElementById("formSuccess");
-  if (!form) return;
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Da dove si parte</span>
+      <h2>Tre modi per iniziare.</h2>
+    </div>
+    <div class="offers">
+      <div class="offer rv"><span class="tag">Una giornata</span><h3>Workshop diagnostico</h3><p>Una giornata con te e le persone chiave. Si esce con le priorità e il piano dei primi 90 giorni, scritto in sala.</p></div>
+      <div class="offer main rv"><span class="tag">Continuativo</span><h3>Fractional Management</h3><p>Entro nel team e lo guido io. Una riunione a settimana con te, i numeri sempre sotto gli occhi.</p></div>
+      <div class="offer rv"><span class="tag">A progetto</span><h3>Sistema di acquisizione</h3><p>Campagne, landing, CRM e automazioni. Lo costruisco, lo metto in moto e lo consegno al tuo team.</p></div>
+    </div>
+  </div>
+</section>
 
-  var messages = {
-    nome: "Inserisci nome e cognome.",
-    azienda: "Inserisci il nome dell'azienda.",
-    piva: "Inserisci una Partita IVA valida (11 cifre).",
-    email: "Inserisci un indirizzo email valido.",
-    telefono: "Inserisci un numero di telefono valido."
-  };
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Come si parte</span>
+      <h2>Quattro passi. Nessun preventivo al buio.</h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><b>1</b><h3>Call conoscitiva</h3><p>Capiamo se ha senso. Se non ce l'ha, te lo dico.</p></div>
+      <div class="step rv"><b>2</b><h3>Questionario</h3><p>Numeri e contesto prima di vederci. Così in sala non si perde tempo.</p></div>
+      <div class="step rv"><b>3</b><h3>Workshop</h3><p>Usciamo con il piano 30-60-90. Non con un "ti mando una proposta".</p></div>
+      <div class="step rv"><b>4</b><h3>Si parte</h3><p>Team, processi, dashboard. E la prima riunione settimanale.</p></div>
+    </div>
+  </div>
+</section>
 
-  function setError(field, msg) {
-    var wrap = field.closest(".field");
-    var err = wrap.querySelector(".field__error");
-    if (msg) { wrap.classList.add("is-invalid"); if (err) err.textContent = msg; }
-    else { wrap.classList.remove("is-invalid"); if (err) err.textContent = ""; }
-  }
+<section id="caso" style="padding-top:0">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Un caso</span>
+      <h2>Tre settembre di fila. <span class="hl">Sempre in crescita.</span></h2>
+    </div>
+    <div class="case rv">
+      <div class="years"><span>2024 ↑</span><span>2025 ↑</span><span>2026 ↑</span></div>
+      <p>Un gruppo multiclub con sedi in tutta Italia. Settembre è il mese in cui tutti spendono di più in pubblicità e la concorrenza è al massimo.</p>
+      <p>Per tre anni di fila il marketing ha portato più clienti e più fatturato dell'anno prima. Nel 2026 con meno contatti del 2025, perché il 17.8% dei nuovi contatti è diventato cliente.</p>
+      <p>Le riunioni con l'imprenditore? Una ogni 40 giorni circa. A monte c'era chiarezza: obiettivi dichiarati, un'offerta forte, pochi KPI che tutti leggono allo stesso modo.</p>
+    </div>
+    <div class="result rv" style="margin-top:12px"><small>Il prossimo caso</small><b class="hl">Il tuo</b><p>Prova sulla tua pelle un vero Fractional Manager. Raccontami la tua situazione di partenza e stabiliamo insieme il risultato a cui arrivare.</p><a href="#contatti" style="color:var(--y1);font-weight:600;text-decoration:none;margin-top:6px">Raccontamela →</a></div>
+  </div>
+</section>
 
-  function validateField(field) {
-    var name = field.name, value = field.value.trim();
-    if (!value) { setError(field, messages[name] || "Campo obbligatorio."); return false; }
-    if (name === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) { setError(field, messages.email); return false; }
-    if (name === "telefono" && value.replace(/[^\d]/g, "").length < 9) { setError(field, messages.telefono); return false; }
-    if (name === "piva" && value.replace(/[^\d]/g, "").length !== 11) { setError(field, messages.piva); return false; }
-    setError(field, null);
-    return true;
-  }
+<section id="chi" class="light chi">
+  <div class="wrap about">
+    <div class="photo2 rv"><img src="/img/riccardo-2.jpg" alt="Riccardo Corsano" style="width:100%;height:100%;object-fit:cover;display:block"></div>
+    <div class="rv">
+      <span class="eyebrow">Chi sono</span>
+      <h2 style="margin-top:14px">Un manager con <span class="hl">10 anni di esperienza</span> nel marketing.</h2>
+      <p class="lead" style="font-size:20px;color:var(--text);font-weight:500">Forgiato sul campo di battaglia, con un'attenzione da boutique e un approccio da startup. Fortemente orientato al risultato, senza trascurare l'etica.</p>
+      <p class="lead">Ho aiutato FitLeads a crescere da zero, fino a diventare una boutique agency che fa lead generation solo per il fitness. Da consulente indipendente ho seguito progetti per aziende multinazionali, organizzazioni multilaterali e startup corporate.</p>
+      <p class="lead">Oggi porto lo stesso metodo dentro le Aziende degli altri. Da Fractional Manager.</p>
+      <div class="testi"><p>"Quando entri tu in azienda, c'è un prima e un dopo."</p><span><em>La frase tipica di un imprenditore con cui lavoro</em></span></div>
+    </div>
+  </div>
+</section>
 
-  form.querySelectorAll("input").forEach(function (input) {
-    input.addEventListener("blur", function () {
-      if (input.closest(".field").classList.contains("is-invalid")) validateField(input);
-    });
-  });
+<section id="contatti">
+  <div class="wrap">
+    <div class="contact rv">
+      <div>
+        <span class="eyebrow">Parliamone</span>
+        <h2 style="margin-top:14px">Vuoi crescere? <span class="hl">Parliamone.</span></h2>
+        <p class="lead">Raccontami dove sei e dove vuoi arrivare. Una call conoscitiva, senza impegno e senza preventivi al buio.</p>
+        <a class="mailbtn" href="#contatti" data-u="corsano.r97" data-d="gmail.com">Preferisci l'email? Scrivimi →</a>
+      </div>
+      <form id="lead" novalidate>
+        <label>Nome e cognome<input name="nome" type="text" autocomplete="name" required></label>
+        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+        <label>Telefono<input name="telefono" type="tel" autocomplete="tel" required></label>
+        <label>Azienda e settore<input name="azienda" type="text" autocomplete="organization" required></label>
+        <label>Dove vuoi portare l'azienda<textarea name="messaggio" rows="4"></textarea></label>
+        <label class="check"><input name="privacy" type="checkbox" required><span>Ho letto l'<a href="/privacy">informativa privacy</a> e acconsento al trattamento dei miei dati per essere ricontattato.</span></label>
+        <button class="btn btn-main" type="submit">Invia la richiesta <span class="arrow">→</span></button>
+        <p class="note" id="lead-msg" role="status">Rispondo entro 48 ore lavorative.</p>
+      </form>
+    </div>
+  </div>
+</section>
 
-  form.addEventListener("submit", function (e) {
+<footer>
+  <div class="wrap">
+    <span>© 2026 Riccardo Corsano · Fractional Manager · Monza · P.IVA 03832240125</span>
+    <span class="legal"><a href="/privacy">Privacy Policy</a><a href="/cookie">Cookie Policy</a></span>
+  </div>
+</footer>
+
+<div class="sticky"><a class="btn btn-main" href="#contatti">Prenota una call conoscitiva <span class="arrow">→</span></a></div>
+
+<script>
+(function(){
+  var SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxasQd-KKlc3PeXIx3soWjaApgk12QT7JRM2qzzi0Vv4iiRfcdiXdFIduj9AfSmrONScg/exec';
+  var m=document.querySelector('.mailbtn');
+  if(m){m.addEventListener('click',function(e){e.preventDefault();location.href='mailto:'+m.dataset.u+'@'+m.dataset.d+'?subject='+encodeURIComponent('Richiesta dal sito');});}
+  var f=document.getElementById('lead'),msg=document.getElementById('lead-msg');
+  if(!f)return;
+  f.addEventListener('submit',function(e){
     e.preventDefault();
-    var inputs = form.querySelectorAll("input"), valid = true, firstInvalid = null;
-    inputs.forEach(function (input) {
-      var ok = validateField(input);
-      if (!ok && !firstInvalid) firstInvalid = input;
-      if (!ok) valid = false;
-    });
-    if (!valid) { if (firstInvalid) firstInvalid.focus(); return; }
-
-    // === Invio lead al Google Sheet ===
-    // Incolla qui l'URL /exec dell'App Web di Google Apps Script (vedi google-apps-script.gs)
-    var SHEET_ENDPOINT = "https://script.google.com/macros/s/AKfycbxasQd-KKlc3PeXIx3soWjaApgk12QT7JRM2qzzi0Vv4iiRfcdiXdFIduj9AfSmrONScg/exec";
-
-    var goToThankYou = function () { window.location.href = "grazie.html"; };
-
-    if (SHEET_ENDPOINT.indexOf("http") === 0) {
-      // URLSearchParams = richiesta "semplice": niente problemi di CORS con Apps Script
-      fetch(SHEET_ENDPOINT, { method: "POST", body: new URLSearchParams(new FormData(form)) })
-        .then(goToThankYou)
-        .catch(goToThankYou);
-    } else {
-      // Endpoint non ancora configurato: vai comunque alla thank-you page
-      goToThankYou();
-    }
+    var ok=true;
+    f.querySelectorAll('[required]').forEach(function(el){var bad=el.type==='checkbox'?!el.checked:!el.value.trim()||(el.type==='email'&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(el.value));el.classList.toggle('err',bad);if(bad)ok=false;});
+    if(!ok){msg.textContent='Compila tutti i campi e accetta l\'informativa privacy.';return;}
+    var btn=f.querySelector('button');btn.disabled=true;msg.textContent='Invio in corso...';
+    var fd=new FormData(f);var data=new URLSearchParams();['nome','email','telefono','messaggio'].forEach(function(k){data.append(k,(fd.get(k)||'').trim());});var az=(fd.get('azienda')||'').trim(),ms=(fd.get('messaggio')||'').trim();data.append('azienda',ms?az+' | '+ms:az);data.append('fonte','riccardocorsano.it');
+    var done=function(){f.reset();btn.disabled=false;msg.textContent='Ricevuto. Ti rispondo entro 48 ore lavorative.';};
+    if(!SHEET_ENDPOINT){setTimeout(done,600);return;}
+    fetch(SHEET_ENDPOINT,{method:'POST',mode:'no-cors',body:data}).then(done).catch(function(){btn.disabled=false;msg.textContent='Qualcosa è andato storto. Riprova tra poco.';});
   });
 })();
-  </script>
+</script>
+<script>
+(function(){
+  var st=document.querySelector('.sticky'),hero=document.querySelector('.hero .ctas'),ct=document.getElementById('contatti');
+  function upd(){var y=hero.getBoundingClientRect().bottom,c=ct.getBoundingClientRect().top;st.classList.toggle('on',y<0&&c>innerHeight*.6);}
+  addEventListener('scroll',upd,{passive:true});upd();
+})();
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('js');
+  var io = new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold: .12, rootMargin: '0px 0px -40px 0px'});
+  document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+})();
+</script>
 </body>
 </html>

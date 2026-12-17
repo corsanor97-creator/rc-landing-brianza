@@ -35,7 +35,7 @@ function doPost(e) {
 
     // intestazioni alla prima esecuzione
     if (sheet.getLastRow() === 0) {
-      sheet.appendRow(["Data", "Nome e cognome", "Azienda", "P.IVA", "Email", "Telefono"]);
+      sheet.appendRow(["Data", "Nome e cognome", "Azienda", "P.IVA", "Email", "Telefono", "Messaggio", "Fonte"]);
     }
 
     var p = (e && e.parameter) ? e.parameter : {};
@@ -45,7 +45,9 @@ function doPost(e) {
       p.azienda  || "",
       p.piva     || "",
       p.email    || "",
-      p.telefono || ""
+      p.telefono || "",
+      p.messaggio || "",
+      p.fonte    || ""
     ]);
 
     if (NOTIFY_EMAIL) {
@@ -55,7 +57,8 @@ function doPost(e) {
         "Azienda: "        + (p.azienda  || "-") + "\n" +
         "P.IVA: "          + (p.piva     || "-") + "\n" +
         "Email: "          + (p.email    || "-") + "\n" +
-        "Telefono: "       + (p.telefono || "-") + "\n";
+        "Telefono: "       + (p.telefono || "-") + "\n" +
+        "Messaggio: "      + (p.messaggio || "-") + "\n";
       MailApp.sendEmail(NOTIFY_EMAIL, "Nuova lead dalla landing", corpo);
     }
 
