@@ -31,6 +31,8 @@ a{color:#FFE08A}
 footer{border-top:1px solid #25252B;padding:28px 0;color:#7D7983;font-size:13px}footer .wrap{max-width:1180px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 footer .legal{display:flex;gap:18px}footer .legal a{color:#A9A5AE;text-decoration:none}</style>
 <style>
+main.wrap{min-height:58vh;display:flex;flex-direction:column;justify-content:center}
+.sign-w{padding:8px 4px 0}.sign-w img{width:280px;max-width:75%;height:auto;display:block}
 .confirm{display:flex;align-items:center;gap:16px;background:#141417;border:1px solid rgba(243,202,91,.35);border-radius:20px;padding:20px 22px;margin:0 0 28px}
 .check{flex:0 0 44px;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(100deg,#FFE08A,#F3CA5B 50%,#E3A93A);color:#1A1200;font-weight:800;font-size:20px}
 .confirm b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-size:20px;color:#F6F3EF}
@@ -54,34 +56,9 @@ footer .legal{display:flex;gap:18px}footer .legal a{color:#A9A5AE;text-decoratio
 <main class="wrap">
 <div class="confirm"><div class="check" aria-hidden="true">✓</div><div><b>Richiesta inviata.</b><span>Ti contatterò io, direttamente.</span></div></div>
 
-<article class="letter">
-<div class="head-l"><b>Riccardo Corsano</b><span>Monza, <span id="oggi">oggi</span></span></div>
-<p class="salut">Ciao<span id="nome"></span>,</p>
-<p>vorrei che anche altri come te potessero vivere quello che il marketing ha fatto per me.</p>
-<p><strong>Il marketing ha cambiato e migliorato la mia vita professionale.</strong></p>
-<p>Da studente mi ha permesso di avviarmi nel mondo del lavoro.<br>Dal nulla, nei primi mesi di Covid, mi ha dato accesso a una delle aziende più vibranti di Milano.</p>
-<p>Da professionista mi ha permesso di arrivare a collaborazioni prestigiose.<br>In poco tempo ho realizzato progetti per aziende enormi, alcune nemmeno le posso citare ancora.</p>
-<p>Da manager mi ha permesso di raggiungere i miei obiettivi di crescita.<br>Progetto dopo progetto, è stata una leva potentissima quando è stata attiva.</p>
-<p>E come mi ha aiutato?</p>
-<p>Ha portato più visibilità. E più clienti.<br>Mi ha fatto raggiungere le persone che volevo.<br>Ma non solo: mi ha fatto raggiungere gli obiettivi che volevo.</p>
-<p>Per questo oggi faccio un passo in più.</p>
-<p>Puoi finalmente avere <span class="hl">un manager dentro la tua azienda</span>, per il tempo che serve.</p>
-<p>Non una semplice "persona che si occupa del marketing", ma un professionista con cui far crescere la tua azienda.</p>
-<p>Non un'agenzia a cui appoggiarti, ma un manager con cui relazionarti e costruire una struttura potente, profittevole, su misura.</p>
-<p>Credo che ogni Imprenditore serio, che sta costruendo o ha costruito un'azienda seria, debba avere un manager così.<br>Non interno: verrebbe assorbito da troppe logiche che ne eroderebbero la capacità di dare direzione.</p>
-<p>I tuoi competitor? Lasciali dove sono. Se iniziamo a lavorare si accorgeranno di te, ti sentiranno.</p>
-<p>Quando ti chiamerò sarà per capire se ci sono i presupposti per lavorare insieme.<br>Seguo pochi progetti, e bene.</p>
-<p>Perché in questa era la differenza la fa chi lavora bene.<br>Non chi va più veloce. Ma chi si sa distinguere.</p>
-<p>Voglio che tu sappia distinguerti.<br>Voglio che scelgano te.</p>
-<p><strong>Andiamo a prenderci il tuo mercato. Insieme.</strong></p>
-<p>Ti lascio con una frase che mi guarda ogni giorno mentre lavoro:</p>
-<blockquote>"Non devi necessariamente vedere tutta la scala, devi solo fare il primo passo."</blockquote>
-<div class="sign"><p style="margin:0">A presto,</p><img src="/img/firma.png" alt="Firma di Riccardo Corsano"></div>
-</article>
+<div class="sign-w"><img src="/img/firma-bianca.png" alt="Firma di Riccardo Corsano"></div>
 <a class="home" href="/">← Torna al sito</a>
 </main>
 <footer><div class="wrap"><span>© 2026 Riccardo Corsano · P.IVA 03832240125</span><span class="legal"><a href="/privacy">Privacy Policy</a><a href="/cookie">Cookie Policy</a></span></div></footer>
-<script>try{var n=sessionStorage.getItem('rc_nome');if(n){n=n.charAt(0).toUpperCase()+n.slice(1).toLowerCase();document.getElementById('nome').textContent=' '+n;}}catch(e){}
-try{document.getElementById('oggi').textContent=new Date().toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'});}catch(e){}</script>
 </body>
 </html>

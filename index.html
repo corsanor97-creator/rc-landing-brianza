@@ -456,7 +456,7 @@ nav.open .mmenu{display:flex}
     if(!ok){msg.textContent='Compila tutti i campi e accetta l\'informativa privacy.';return;}
     var btn=f.querySelector('button');btn.disabled=true;msg.textContent='Invio in corso...';
     var fd=new FormData(f);var data=new URLSearchParams();['nome','email','telefono','messaggio'].forEach(function(k){data.append(k,(fd.get(k)||'').trim());});var az=(fd.get('azienda')||'').trim(),ms=(fd.get('messaggio')||'').trim();data.append('azienda',ms?az+' | '+ms:az);data.append('fonte','riccardocorsano.it');
-    var done=function(){try{sessionStorage.setItem('rc_nome',(fd.get('nome')||'').trim().split(/\s+/)[0]);}catch(e){}location.href='/grazie';};
+    var done=function(){location.href='/grazie';};
     if(!SHEET_ENDPOINT){setTimeout(done,600);return;}
     fetch(SHEET_ENDPOINT,{method:'POST',mode:'no-cors',body:data}).then(done).catch(function(){btn.disabled=false;msg.textContent='Qualcosa è andato storto. Riprova tra poco.';});
   });
