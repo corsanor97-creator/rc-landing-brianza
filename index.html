@@ -27,6 +27,19 @@ footer .legal{display:flex;gap:18px}footer .legal a{color:var(--muted)}footer .l
 .testi{position:relative;padding:84px 28px 28px!important;overflow:hidden}
 .testi .qm{position:absolute;top:2px;left:22px;margin:0!important;font-family:"Bricolage Grotesque",Georgia,serif;font-weight:800;font-size:150px;line-height:1;color:var(--y2)!important;opacity:.95}
 .testi p{font-size:26px!important;line-height:1.25!important}
+
+.more{margin-top:20px;border-top:1px solid rgba(22,21,26,.14);border-bottom:1px solid rgba(22,21,26,.14)}
+.more summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:20px 2px;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:22px;color:var(--ink);letter-spacing:-.01em}
+.more summary::-webkit-details-marker{display:none}
+.more summary i{position:relative;width:36px;height:36px;border-radius:50%;background:var(--ink);flex:0 0 36px}
+.more summary i::before,.more summary i::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;margin:-1px 0 0 -7px;background:var(--y2);border-radius:2px;transition:transform .3s ease}
+.more summary i::after{transform:rotate(90deg)}
+.more[open] summary i::after{transform:rotate(0)}
+.more-list{display:flex;flex-direction:column;gap:4px;padding:0 2px 22px;animation:fIn .45s ease both}
+.proj{padding:14px 0;border-top:1px dashed rgba(22,21,26,.14)}
+.proj:first-child{border-top:0;padding-top:2px}
+.proj b{display:block;font-family:"Bricolage Grotesque",sans-serif;font-weight:800;font-size:24px;color:var(--ink);letter-spacing:-.02em}
+.proj p{margin-top:4px;color:#4A4751;font-size:16px}
 </style>
 <style>
 :root{
@@ -406,6 +419,13 @@ nav.open .mmenu{display:flex}
       <p class="lead">Ho aiutato FitLeads a crescere da zero, fino a diventare una boutique agency che fa lead generation solo per il fitness. Da consulente indipendente ho seguito progetti per aziende multinazionali, organizzazioni multilaterali e startup corporate.</p>
       <p class="lead">Oggi porto lo stesso metodo dentro le Aziende degli altri. Da Fractional Manager.</p>
       <div class="testi"><span class="qm" aria-hidden="true">“</span><p>Quando entri tu in azienda, c'è un prima e un dopo.</p><span><em>La frase tipica di un imprenditore con cui lavoro</em></span></div>
+      <details class="more">
+        <summary><span>Altri progetti</span><i aria-hidden="true"></i></summary>
+        <div class="more-list">
+          <div class="proj"><b>Zona Fanta</b><p>Partita da zero dai banchi dell'università, è diventata una delle più grandi community di fantacalcio in Italia. Il suo podcast è arrivato su La Gazzetta dello Sport.</p></div>
+          <div class="proj"><b>FantaGOAT</b><p>La mia prima startup: 100.000€ raccolti in crowdfunding in circa 45 giorni.</p></div>
+        </div>
+      </details>
     </div>
   </div>
 </section>
