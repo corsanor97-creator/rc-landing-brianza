@@ -16,9 +16,7 @@
         - Chi ha accesso: Chiunque
    8. Distribuisci -> autorizza l'accesso (accetta i permessi).
    9. Copia l'"URL dell'app web" (finisce con /exec).
-   10. Incolla quell'URL dentro index.html, nella riga:
-         var SHEET_ENDPOINT = "...";
-   11. Ricarica index.html + grazie.html su Vercel.
+   10. L'URL va nel sito, nella riga var SHEET_ENDPOINT = '...';
 
    NB: se in futuro modifichi questo script, vai su
    "Distribuisci -> Gestisci distribuzioni" e pubblica una
@@ -39,27 +37,51 @@ function doPost(e) {
     }
 
     var p = (e && e.parameter) ? e.parameter : {};
+
+    // il sito invia "azienda | obiettivo" nello stesso campo: li separo
+    var azienda = p.azienda || "";
+    var messaggio = p.messaggio || "";
+    if (!messaggio && azienda.indexOf(" | ") > -1) {
+      messaggio = azienda.substring(azienda.indexOf(" | ") + 3);
+      azienda = azienda.substring(0, azienda.indexOf(" | "));
+    }
+
     sheet.appendRow([
       new Date(),
       p.nome     || "",
-      p.azienda  || "",
+      azienda,
       p.piva     || "",
       p.email    || "",
       p.telefono || "",
-      p.messaggio || "",
+      messaggio,
       p.fonte    || ""
     ]);
 
     if (NOTIFY_EMAIL) {
-      var corpo =
-        "Nuova richiesta dalla landing:\n\n" +
-        "Nome e cognome: " + (p.nome     || "-") + "\n" +
-        "Azienda: "        + (p.azienda  || "-") + "\n" +
-        "P.IVA: "          + (p.piva     || "-") + "\n" +
-        "Email: "          + (p.email    || "-") + "\n" +
-        "Telefono: "       + (p.telefono || "-") + "\n" +
-        "Messaggio: "      + (p.messaggio || "-") + "\n";
-      MailApp.sendEmail(NOTIFY_EMAIL, "Nuova lead dalla landing", corpo);
+      var campi = [
+        ["Nome e cognome", p.nome],
+        ["Azienda e settore", azienda],
+        ["Obiettivo", messaggio],
+        ["Email", p.email],
+        ["Telefono", p.telefono]
+      ];
+      var testo = "Nuova richiesta da riccardocorsano.it\n\n";
+      var html = '<div style="font-family:Arial,sans-serif;font-size:15px;color:#16151A;line-height:1.5">' +
+                 '<p style="margin:0 0 18px;font-size:17px"><b>Nuova richiesta da riccardocorsano.it</b></p>';
+      for (var i = 0; i < campi.length; i++) {
+        var v = campi[i][1] || "-";
+        testo += campi[i][0].toUpperCase() + "\n" + v + "\n\n";
+        html += '<p style="margin:0 0 14px"><span style="font-size:12px;color:#7D7983;text-transform:uppercase;letter-spacing:.08em">' +
+                campi[i][0] + '</span><br>' + String(v).replace(/</g, "&lt;") + '</p>';
+      }
+      html += '</div>';
+      MailApp.sendEmail({
+        to: NOTIFY_EMAIL,
+        subject: "Nuova richiesta dal sito: " + (p.nome || "senza nome"),
+        body: testo,
+        htmlBody: html,
+        replyTo: p.email || NOTIFY_EMAIL
+      });
     }
 
     return ContentService
